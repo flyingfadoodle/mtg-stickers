@@ -81,6 +81,31 @@ li.flex{border-style:dashed}
 .tile .rank{font-size:15px}
 .clear{border:1px solid var(--line);background:var(--bg);color:var(--muted);border-radius:999px;padding:5px 12px;cursor:pointer;font:inherit;font-size:13px;margin-top:12px}
 @media (max-width:640px){.hero{grid-template-columns:1fr}.hero img{width:160px}.tiles{grid-template-columns:repeat(2,1fr)}}
+/* draw tab */
+.drawbar .count{font-weight:700;margin-right:auto}
+.btn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:9px 14px;font:inherit;font-weight:600;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+h3.sub{font:700 18px ui-serif,Georgia,serif;margin:28px 0 4px}
+h3.sub small{font:400 13px ui-sans-serif,system-ui;color:var(--muted)}
+.pickgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px;margin-top:10px}
+.pk{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:9px 11px;cursor:pointer;text-align:left;font:inherit;color:var(--ink);display:flex;gap:9px;align-items:flex-start}
+.pk:hover{border-color:var(--accent)}
+.pk.on{border-color:var(--accent);background:var(--accent-soft)}
+.pk .box{width:18px;height:18px;border-radius:5px;border:1.5px solid var(--muted);flex:none;margin-top:1px;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff}
+.pk.on .box{background:var(--accent);border-color:var(--accent)}
+.pk .t{font-size:12.5px;color:var(--muted);margin-top:2px;line-height:1.3}
+.handrow{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.hcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px;animation:pop .35s ease both}
+.hcard:nth-child(2){animation-delay:.08s}.hcard:nth-child(3){animation-delay:.16s}
+@keyframes pop{from{opacity:0;transform:translateY(10px) scale(.97)}to{opacity:1;transform:none}}
+.hcard img{width:100%;border-radius:8px;background:var(--line);aspect-ratio:488/680;object-fit:cover;cursor:pointer}
+.hcard h4{font:700 16px/1.2 ui-serif,Georgia,serif;margin:10px 0 6px}
+.stk{display:flex;gap:8px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 8px;margin-top:6px;font:inherit;font-size:13.5px;cursor:pointer}
+.stk.used{opacity:.4;text-decoration:line-through}
+.stk .cost{min-width:38px}
+.hint{color:var(--muted);font-size:13px;margin:10px 0 0}
+@media (max-width:760px){.handrow{grid-template-columns:1fr}}
 /* sheets tab */
 .sheetgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin-top:16px}
 .sheet{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;cursor:pointer}
@@ -114,6 +139,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
 </header>
 <nav class="tabs">
   <button data-tab="cards" class="on">By card</button>
+  <button data-tab="draw">Your 10 + draw</button>
   <button data-tab="sheets">All 48 sheets</button>
   <button data-tab="method">How it's scored</button>
 </nav>
@@ -129,6 +155,17 @@ footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);fon
     </div>
     <div id="detail"></div>
     <div id="browse"></div>
+  </section>
+  <section id="tab-draw" hidden>
+    <div class="controls drawbar">
+      <span class="count" id="dcount"></span>
+      <button class="btn primary" id="drawbtn">Draw 3 sheets</button>
+      <button class="btn" id="loadbest"></button>
+      <button class="btn" id="dclear">Clear</button>
+    </div>
+    <div id="hand"></div>
+    <h3 class="sub">Your sticker deck <small>(tap sheets to add or remove)</small></h3>
+    <div class="pickgrid" id="pickgrid"></div>
   </section>
   <section id="tab-sheets" hidden>
     <div class="controls">
@@ -218,14 +255,58 @@ function renderCards(){
   el.innerHTML = `<div class="hero">
       <a href="${sfl(c.name)}" target="_blank" rel="noopener"><img src="${img(c.name)}" alt="${esc(c.name)}"></a>
       <div><h2>${esc(c.name)}</h2><div class="meta">${tags}</div><p class="how">${esc(c.how)}</p>
+      ${c.guide?`<p class="how"><b>Community guide:</b> ${esc(c.guide)}</p>`:''}
       <p class="ev">Average value of a random three-sheet draw: <b>${b.ev}</b>${c.role==='name'?' (in this card\'s own units, e.g. unique vowels)':''}</p>
       ${flex?'<p class="ev">Dashed sheets are flex slots. They never decide a draw for this card, so they hold the strongest general sheets for your other sticker cards.</p>':''}
-      <button class="clear" onclick="selectCard(null)">Choose a different card</button></div></div>
+      <button class="clear" onclick="selectCard(null)">Choose a different card</button>
+      <button class="clear" onclick="deck=new Set(cur.banks[st.bank].picks.map(p=>p.id));hand=[];saveDeck();document.querySelector('nav.tabs [data-tab=draw]').click();drawHand()">Use these 10 and draw</button></div></div>
     <div class="tiles">${b.picks.map((p,i) => `<div class="tile ${p.flex?'flex':''}" data-sheet="${p.id}">
       <img loading="lazy" src="${simg(p.id)}" alt="${esc(S[p.id].name)} sticker sheet">
       <div class="top"><span class="rank">${i+1}</span><span class="sname">${esc(S[p.id].name)}</span></div>
       <div class="take">${p.flex?'<span class="k f">FLEX</span>':''}${pickHTML(p.pick)}</div></div>`).join('')}</div>`;
 }
+// ---- your 10 + draw ----
+let deck = new Set(), hand = [], used = new Set();
+try { const d = JSON.parse(localStorage.getItem('stickerDeck')||'[]'); d.forEach(i => S[i] && deck.add(i)); } catch(e){}
+const saveDeck = () => { try { localStorage.setItem('stickerDeck', JSON.stringify([...deck])); } catch(e){} };
+function rnd(n){ const a = new Uint32Array(1); crypto.getRandomValues(a); return a[0] % n; }
+function drawHand(){
+  const pool = [...deck]; hand = [];
+  while(hand.length < 3){ hand.push(pool.splice(rnd(pool.length), 1)[0]); }
+  used = new Set(); renderDraw();
+}
+function renderDraw(){
+  const n = deck.size, ok = n >= 10;
+  document.getElementById('dcount').textContent = `${n} sheet${n===1?'':'s'} chosen` + (ok ? '' : ` — pick ${10-n} more (10 minimum)`);
+  document.getElementById('drawbtn').disabled = !ok;
+  const lb = document.getElementById('loadbest');
+  lb.textContent = cur ? `Use ${cur.name}'s best 10` : 'Use a card\'s best 10 (choose one in By card)';
+  lb.disabled = !cur;
+  const hEl = document.getElementById('hand');
+  hEl.innerHTML = hand.length ? `<div class="handrow">${hand.map(id => { const s = S[id]; return `<div class="hcard">
+      <img src="${simg(id)}" alt="${esc(s.name)} sticker sheet" data-sheet="${id}">
+      <h4>${esc(s.name)}</h4>
+      ${s.names.map((nm,i) => stk(`${id}n${i}`, '<span class="cost">free</span>', `<span class="k n">NAME</span>${esc(nm)}`)).join('')}
+      ${s.abilities.map((a,i) => stk(`${id}a${i}`, `<span class="cost">${a.cost} TK</span>`, `<span class="k a">ABILITY</span>${esc(a.text)}`)).join('')}
+      ${s.pts.map((p,i) => stk(`${id}p${i}`, `<span class="cost">${p.cost} TK</span>`, `<span class="k p">P/T</span>${p.p}/${p.t}`)).join('')}
+    </div>`; }).join('')}</div><p class="hint">These are your only stickers this game. Tap a sticker to mark it placed. Art stickers (3 per sheet) aren't listed.</p>`
+    : `<p class="hint">${ok ? 'Hit Draw to get your three random sheets for this game.' : 'Choose at least 10 sheets below, or load a card\'s optimal 10.'}</p>`;
+  document.getElementById('pickgrid').innerHTML = DATA.sheets.map(s => {
+    const on = deck.has(s.id), best = s.abilities.slice().sort((a,b)=>b.score-a.score)[0];
+    return `<button class="pk ${on?'on':''}" data-pick="${s.id}"><span class="box">${on?'✓':''}</span><span><b>${esc(s.name)}</b><div class="t">#${s.id} · ${best.cost} TK ${esc(best.text.length>60?best.text.slice(0,58)+'…':best.text)}</div></span></button>`;
+  }).join('');
+}
+const stk = (key, cost, body) => `<button class="stk ${used.has(key)?'used':''}" data-stk="${key}">${cost}<span>${body}</span></button>`;
+document.getElementById('tab-draw').addEventListener('click', e => {
+  const p = e.target.closest('[data-pick]');
+  if(p){ const id = +p.dataset.pick; deck.has(id) ? deck.delete(id) : deck.add(id); hand = hand.filter(h => deck.has(h)); saveDeck(); renderDraw(); return; }
+  const k = e.target.closest('[data-stk]');
+  if(k){ const key = k.dataset.stk; used.has(key) ? used.delete(key) : used.add(key); k.classList.toggle('used'); }
+});
+document.getElementById('drawbtn').onclick = drawHand;
+document.getElementById('dclear').onclick = () => { deck.clear(); hand = []; saveDeck(); renderDraw(); };
+document.getElementById('loadbest').onclick = () => { if(!cur) return; deck = new Set(cur.banks[st.bank].picks.map(p => p.id)); hand = []; saveDeck(); renderDraw(); };
+
 function stickerRows(s){
   return s.abilities.map(a => `<span class="cost">${a.cost} TK</span><span>${esc(a.text)}</span><span class="score">${a.score}/10</span>${a.note?`<span class="note">${esc(a.note)}</span>`:''}`).join('') +
     s.pts.map(p => `<span class="cost">${p.cost} TK</span><span><span class="k p">P/T</span>${p.p}/${p.t}</span><span></span>`).join('');
@@ -257,7 +338,8 @@ document.addEventListener('click', e => { const s = e.target.closest('[data-shee
 document.querySelector('nav.tabs').onclick = e => {
   const b = e.target.closest('button'); if(!b) return;
   document.querySelectorAll('nav.tabs button').forEach(x => x.classList.toggle('on', x===b));
-  ['cards','sheets','method'].forEach(t => document.getElementById('tab-'+t).hidden = t!==b.dataset.tab);
+  ['cards','draw','sheets','method'].forEach(t => document.getElementById('tab-'+t).hidden = t!==b.dataset.tab);
+  if(b.dataset.tab==='draw') renderDraw();
 };
 const qEl = document.getElementById('q');
 qEl.oninput = openOpts; qEl.onfocus = openOpts;
@@ -277,7 +359,7 @@ seg(document.getElementById('bank'), {0:'0',2:'2',4:'4',6:'6'}, 'bank', () => { 
 seg(document.getElementById('sort'), {popular:'Most picked', best:'Best ability', id:'Sheet #'}, 'sort', renderSheets);
 document.getElementById('method').innerHTML = __METHOD__;
 cur = DATA.cards.find(c => c.name === decodeURIComponent(location.hash.slice(1))) || null; if(cur) qEl.value = cur.name;
-renderCards(); renderSheets();
+renderCards(); renderSheets(); renderDraw();
 </script>
 </body>
 </html>

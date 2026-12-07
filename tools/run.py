@@ -49,8 +49,8 @@ def scampire_bonus():
 # ---------------------------------------------------------------------------
 ALL = {'ability', 'pt'}
 C = []
-def card(name, cid, legal, role, how, grant=0, **prof):
-    C.append(dict(name=name, ci=cid, legal=legal, role=role, how=how, grant=grant, prof=prof))
+def card(name, cid, legal, role, how, grant=0, guide='', **prof):
+    C.append(dict(name=name, ci=cid, legal=legal, role=role, how=how, grant=grant, guide=guide, prof=prof))
 
 # Placers that can use any sticker
 card('Aerialephant', 'W', True, 'placer', 'ETB: 1 ticket, then any sticker on a nonland permanent you own', 1, kinds=ALL)
@@ -71,7 +71,8 @@ card('Glitterflitter', 'U', True, 'placer', 'ETB: 1 ticket + any sticker', 1, ki
 card('Lineprancers', 'G', True, 'placer', 'ETB: 2 tickets + a power/toughness sticker on a creature', 2, kinds={'pt'})
 card('Minotaur de Force', 'R', True, 'placer', 'ETB: 1 ticket + any sticker', 1, kinds=ALL)
 card('Park Bleater', 'W', True, 'placer', 'A ticket per creature you own entering; repeatable sticker on a creature that entered this turn', 3, kinds=ALL, k=2)
-card('Pin Collection', 'W', True, 'placer', 'Free ability sticker with ticket cost <= X; equipped creature gains it. Ticket bank here = extra X mana.', 0, kinds={'ability'}, special='pin')
+card('Pin Collection', 'W', True, 'placer', 'Free ability sticker with ticket cost <= X; both the Equipment and the equipped creature have it, so triggers and tap abilities double up. Saved tickets here = extra X mana.', 0, kinds={'ability'}, special='pin',
+     guide='Doubles: exalted x2 (Cannonball), Magecraft (Homunculus), 2 damage per ETB (Geek Lotus), drain (Flamingo); taps twice and is never summoning sick: mana (Squirrel, Pants, Dinosaur), untap (Acrobat Toast); sac/exile outlets (Elephant Meteor, Flamingo); hexproof (Trapeze Elf).')
 card('Prize Wall', 'U', True, 'placer', 'Repeatable: U,T for a ticket; 4U,T for any sticker', 2, kinds=ALL, k=2)
 card('Robo-Piñata', 'W', True, 'placer', 'Dies: 2 tickets OR a sticker (so the sticker uses banked tickets)', 0, kinds=ALL)
 card('Scampire', 'B', True, 'placer', 'ETB: 1 ticket + sticker on a creature card in your graveyard; reanimates it each turn, so leave/die/attack stickers retrigger', 1, kinds=ALL, special='scampire')
@@ -79,20 +80,26 @@ card('Stiltstrider', 'G', True, 'placer', 'ETB: 2 tickets + any sticker', 2, kin
 card('Ticketomaton', '', True, 'placer', 'ETB: 1 ticket + any sticker', 1, kinds=ALL)
 card('Tusk and Whiskers', 'GW', True, 'placer', 'Repeatable ticket + sticker; ability stickers on creatures also add a +1/+1 counter', 1, kinds=ALL, k=2, ability_bonus=1.5)
 card('Wicker Picker', '', True, 'placer', 'Gives creature spells sticker kicker {1}: many stickers per game, no tickets of its own', 0, kinds=ALL, k=2)
+card('Wicker Picker (counters deck)', '', True, 'placer', 'Wicker Picker in a counters deck (Hallar, Verazol, Atraxa): tickets are counters you can proliferate, and counter-themed stickers get a bonus', 0, kinds=ALL, k=2, special='counters',
+     guide='Twelve counter-relevant sheets: Brushwagg (persist), Elephant Meteor (proliferate), Dead Squirrel (infect), Juggler (bolster), Coward Parade (mentor), Bamboozle (tickets, undying), Seltzer (monstrosity), Tourist Laser (outlast, 7 tickets), Elder Kitty, Ogre Bupkis, Angel Flame (heroic), Lightning Mage (landfall).')
 card('Scavenger Hunt', '', False, 'placer', 'Attraction prize (all 6 versions): 2 tickets + any sticker', 2, kinds=ALL)
 card('Trivia Contest', '', False, 'placer', 'Attraction prize (all 6 versions): 3 tickets + any sticker', 3, kinds=ALL)
 
 # Name-sticker cards
-card('_____ Balls of Fire', 'R', True, 'name', 'Damage = number of o\'s in its name stickers', name_fn=count_o, kinds={'name'})
+card('_____ Balls of Fire', 'R', True, 'name', 'Damage = number of o\'s in all its name stickers, and it re-triggers whenever you add another, so you want several o-heavy stickers per draw', name_fn=count_o, kinds={'name'}, k=3,
+     guide='Guide pick: the ten sheets with a 2+ o sticker (Contortionist, Loxodon, Notorious have three).')
 card('_____ Bird Gets the Worm', 'W', True, 'name', 'Gain life = unique vowels on the name sticker', name_fn=vowels, kinds={'name'})
-card('_____ Goblin', 'R', True, 'name', 'Add R for each unique vowel on the name sticker', name_fn=vowels, kinds={'name'})
+card('_____ Goblin', 'R', True, 'name', 'Add R for each unique vowel on the name sticker (Y counts)', name_fn=vowels, kinds={'name'},
+     guide='The standout sticker card for Commander: with the nine 4+ vowel sheets it always nets mana. Delusionary has all six vowels for six red. Pairs with Cloudstone Curio-style bounce loops.')
 card('_____-o-saurus', 'G', True, 'name', '+1/+1 counter per unique vowel on the name sticker', name_fn=vowels, kinds={'name'})
 card('Wizards of the _____', 'U', True, 'name', 'Look at X cards, X = unique vowels on the name sticker', name_fn=vowels, kinds={'name'})
 card('Wolf in _____ Clothing', 'B', True, 'name', 'Up to X creatures get -1/-1, X = unique vowels', name_fn=vowels, kinds={'name'})
-card('Make a _____ Splash', 'U', True, 'name', 'Tap X creatures, X = number of u\'s in its name stickers', name_fn=count_u, kinds={'name'})
+card('Make a _____ Splash', 'U', True, 'name', 'Tap X creatures, X = number of u\'s in its name stickers; re-triggers on each new sticker', name_fn=count_u, kinds={'name'}, k=3,
+     guide='Only four sheets have a word with 2+ u\'s: Homunculus, Fungus, Unassuming, Unglued.')
 card('Fight the _____ Fight', 'G', True, 'name', '+0/+2 if the name sticker has 8+ letters', name_fn=len8, kinds={'name'})
 card('Last Voyage of the _____', 'B', True, 'name', '+2/+0 if the name sticker has 7 or fewer letters', name_fn=len7, kinds={'name'})
-card('_____ _____ Rocketship', '', True, 'name', 'Two name stickers; +1/+1 per sticker starting with the letter you choose, so you want two sharing a first letter', special='rocket', kinds={'name'})
+card('_____ _____ Rocketship', '', True, 'name', 'Two name stickers; +1/+1 per sticker starting with the letter you choose, so you want two sharing a first letter', special='rocket', kinds={'name'},
+     guide='Ten sheets have a C sticker, so a C-heavy set guarantees +2/+2.')
 card('Knight in _____ Armor', 'W', False, 'name', 'Protection from names starting with the sticker\'s first letter, so common initials (S, C, T, G, B) are best', name_fn=initial, kinds={'name'})
 card('Angelic Harold', 'UW', False, 'name', 'Creatures with 3+ words in their name get +1/+1; two-word stickers add more words', name_fn=words, kinds={'name'})
 for n, ci, how in [('Baaallerina', 'U', 'Any name sticker works'), ('Sword-Swallowing Seraph', 'W', 'Any name sticker works'),
@@ -147,6 +154,20 @@ def scampire_adjust(sheets):
                 a2['score'] = min(10, a['score'] + 3)
             if a['text'] == 'Haste':
                 a2['score'] = 1
+            s2['abilities'].append(a2)
+        out.append(s2)
+    return out
+
+PIN_DOUBLE = {(4,0),(26,1),(32,1),(46,1),(8,0),(38,0),(45,0),(19,1),(7,0),(46,0),(5,1)}
+COUNTERS = {(3,1),(7,1),(8,1),(13,0),(17,0),(18,0),(18,1),(20,1),(21,0),(21,1),(33,1),(40,0),(42,0),(48,0)}
+def boost(sheets, keys, mult=1.0, add=0.0):
+    out = []
+    for s in sheets:
+        s2 = dict(s); s2['abilities'] = []
+        for i, a in enumerate(s['abilities']):
+            a2 = dict(a)
+            if (s['id'], i) in keys:
+                a2['score'] = min(10, a['score'] * mult + add)
             s2['abilities'].append(a2)
         out.append(s2)
     return out
@@ -224,11 +245,12 @@ def best_pick(prof, budget, sheet):
 results = []
 cache = {}
 for c in C:
-    entry = {k: c[k] for k in ('name', 'ci', 'legal', 'role', 'how', 'grant')}
+    entry = {k: c[k] for k in ('name', 'ci', 'legal', 'role', 'how', 'grant', 'guide')}
     entry['banks'] = {}
     for bank in BANKS:
         prof, budget = build_profile(c, bank)
-        sheets = scampire_adjust(SHEETS) if prof.get('special') == 'scampire' else SHEETS
+        sp = prof.get('special')
+        sheets = scampire_adjust(SHEETS) if sp == 'scampire' else boost(SHEETS, PIN_DOUBLE, 1.6) if sp == 'pin' else boost(SHEETS, COUNTERS, add=3) if sp == 'counters' else SHEETS
         key = None if prof.get('pair_fn') or prof.get('special') or prof.get('name_fn') or prof.get('pt_fn') or prof.get('ability_mult') or prof.get('ability_bonus') \
             else (tuple(sorted(prof['kinds'])), prof.get('k', 1), budget)
         if key and key in cache:

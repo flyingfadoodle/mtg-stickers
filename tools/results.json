@@ -1689,6 +1689,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket, then any sticker on a nonland permanent you own",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -2060,6 +2061,7 @@
    "role": "placer",
    "how": "ETB: 3 tickets + any sticker. Its base P/T becomes the total P/T of all your stickers, so big P/T stickers count double.",
    "grant": 3,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -2422,6 +2424,7 @@
    "role": "placer",
    "how": "7 tickets; token gets a P/T sticker plus name/art/ability stickers. Tickets are shared between the P/T and ability sticker.",
    "grant": 7,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 6,
@@ -2776,6 +2779,7 @@
    "role": "placer",
    "how": "Repeatable: 2 tickets + any sticker on each combat-damage hit",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -3138,6 +3142,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + any sticker",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -3509,6 +3514,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + any sticker",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -3880,6 +3886,7 @@
    "role": "placer",
    "how": "ETB: 2 tickets + any sticker; it also gains every ability sticker you own, so ability stickers are worth more",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -4242,6 +4249,7 @@
    "role": "placer",
    "how": "Modes: 2 tickets + any sticker",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -4606,6 +4614,7 @@
    "role": "placer",
    "how": "Attraction: repeatable sticker, no tickets of its own",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -4975,6 +4984,7 @@
    "role": "placer",
    "how": "Attraction prize: 4 tickets + any sticker",
    "grant": 4,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 4,
@@ -5340,6 +5350,7 @@
    "role": "placer",
    "how": "End step: 1 ticket each turn; a sticker if you control an Employee, Performer and Robot",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -5704,6 +5715,7 @@
    "role": "placer",
    "how": "2 tickets + any sticker",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -6068,6 +6080,7 @@
    "role": "placer",
    "how": "Attraction: 3 tickets on one visit, any sticker on another",
    "grant": 3,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -6432,6 +6445,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + any sticker",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -6803,6 +6817,7 @@
    "role": "placer",
    "how": "ETB: 2 tickets + a power/toughness sticker on a creature",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -7165,6 +7180,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + any sticker",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -7536,6 +7552,7 @@
    "role": "placer",
    "how": "A ticket per creature you own entering; repeatable sticker on a creature that entered this turn",
    "grant": 3,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -7896,27 +7913,28 @@
    "ci": "W",
    "legal": true,
    "role": "placer",
-   "how": "Free ability sticker with ticket cost <= X; equipped creature gains it. Ticket bank here = extra X mana.",
+   "how": "Free ability sticker with ticket cost <= X; both the Equipment and the equipped creature have it, so triggers and tap abilities double up. Saved tickets here = extra X mana.",
    "grant": 0,
+   "guide": "Doubles: exalted x2 (Cannonball), Magecraft (Homunculus), 2 damage per ETB (Geek Lotus), drain (Flamingo); taps twice and is never summoning sick: mana (Squirrel, Pants, Dinosaur), untap (Acrobat Toast); sac/exile outlets (Elephant Meteor, Flamingo); hexproof (Trapeze Elf).",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 6.51,
+     "ev": 9.08,
      "picks": [
-      {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ]
-      },
       {
        "id": 8,
        "pick": [
         "a",
         2,
         "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
        ]
       },
       {
@@ -7936,6 +7954,14 @@
        ]
       },
       {
+       "id": 46,
+       "pick": [
+        "a",
+        2,
+        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
+       ]
+      },
+      {
        "id": 37,
        "pick": [
         "a",
@@ -7944,11 +7970,11 @@
        ]
       },
       {
-       "id": 46,
+       "id": 4,
        "pick": [
         "a",
         2,
-        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
+        "Exalted, exalted"
        ]
       },
       {
@@ -7960,19 +7986,100 @@
        ]
       },
       {
-       "id": 30,
+       "id": 26,
        "pick": [
         "a",
         2,
-        "{T}: Draw a card, then discard a card."
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 5,
+       "pick": [
+        "a",
+        2,
+        "Whenever you cast a spell, this creature gets +X/+X until end of turn, where X is the amount of generic mana in that spell's mana cost."
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "2": {
+     "budget": 2,
+     "ev": 9.92,
+     "picks": [
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ]
+      },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
        ]
       },
       {
        "id": 26,
        "pick": [
         "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ]
+      },
+      {
+       "id": 45,
+       "pick": [
+        "a",
         2,
-        "{1}: Target creature gains all creature types until end of turn."
+        "{T}: Add {2}. Spend this mana only to cast creature spells."
+       ]
+      },
+      {
+       "id": 5,
+       "pick": [
+        "a",
+        3,
+        "Hexproof"
+       ]
+      },
+      {
+       "id": 32,
+       "pick": [
+        "a",
+        4,
+        "Whenever a creature enters under your control, this permanent deals 2 damage to target player."
+       ]
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        2,
+        "Sacrifice this permanent: Draw two cards."
+       ],
+       "flex": true
+      },
+      {
+       "id": 46,
+       "pick": [
+        "a",
+        2,
+        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
        ],
        "flex": true
       },
@@ -7987,114 +8094,10 @@
       }
      ]
     },
-    "2": {
-     "budget": 2,
-     "ev": 7.53,
-     "picks": [
-      {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ]
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ]
-      },
-      {
-       "id": 8,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
-       ]
-      },
-      {
-       "id": 9,
-       "pick": [
-        "a",
-        3,
-        "Double strike"
-       ]
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ]
-      },
-      {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ]
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ]
-      },
-      {
-       "id": 25,
-       "pick": [
-        "a",
-        4,
-        "When this permanent dies, destroy target nonland permanent."
-       ]
-      },
-      {
-       "id": 45,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {2}. Spend this mana only to cast creature spells."
-       ],
-       "flex": true
-      },
-      {
-       "id": 4,
-       "pick": [
-        "a",
-        2,
-        "Exalted, exalted"
-       ],
-       "flex": true
-      }
-     ]
-    },
     "4": {
      "budget": 4,
-     "ev": 7.53,
+     "ev": 9.92,
      "picks": [
-      {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ]
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ]
-      },
       {
        "id": 8,
        "pick": [
@@ -8104,11 +8107,11 @@
        ]
       },
       {
-       "id": 9,
+       "id": 38,
        "pick": [
         "a",
-        3,
-        "Double strike"
+        2,
+        "{T}: Add one mana of any color."
        ]
       },
       {
@@ -8120,27 +8123,11 @@
        ]
       },
       {
-       "id": 6,
+       "id": 26,
        "pick": [
         "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ]
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ]
-      },
-      {
-       "id": 25,
-       "pick": [
-        "a",
-        4,
-        "When this permanent dies, destroy target nonland permanent."
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
        ]
       },
       {
@@ -8149,15 +8136,48 @@
         "a",
         2,
         "{T}: Add {2}. Spend this mana only to cast creature spells."
+       ]
+      },
+      {
+       "id": 5,
+       "pick": [
+        "a",
+        3,
+        "Hexproof"
+       ]
+      },
+      {
+       "id": 32,
+       "pick": [
+        "a",
+        4,
+        "Whenever a creature enters under your control, this permanent deals 2 damage to target player."
+       ]
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        2,
+        "Sacrifice this permanent: Draw two cards."
        ],
        "flex": true
       },
       {
-       "id": 4,
+       "id": 46,
+       "pick": [
+        "a",
+        2,
+        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
        "pick": [
         "a",
         3,
-        "Shadow"
+        "Double strike"
        ],
        "flex": true
       }
@@ -8165,30 +8185,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 7.53,
+     "ev": 9.92,
      "picks": [
-      {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ]
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ]
-      },
       {
        "id": 8,
        "pick": [
         "a",
         2,
         "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
        ]
       },
       {
@@ -8200,48 +8212,57 @@
        ]
       },
       {
-       "id": 9,
+       "id": 26,
        "pick": [
         "a",
         3,
-        "Double strike"
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
        ]
       },
       {
-       "id": 13,
+       "id": 45,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {2}. Spend this mana only to cast creature spells."
+       ]
+      },
+      {
+       "id": 5,
+       "pick": [
+        "a",
+        3,
+        "Hexproof"
+       ]
+      },
+      {
+       "id": 32,
        "pick": [
         "a",
         4,
-        "Indestructible"
+        "Whenever a creature enters under your control, this permanent deals 2 damage to target player."
        ]
       },
       {
-       "id": 25,
-       "pick": [
-        "a",
-        4,
-        "When this permanent dies, destroy target nonland permanent."
-       ]
-      },
-      {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ]
-      },
-      {
-       "id": 3,
+       "id": 7,
        "pick": [
         "p",
-        6,
-        "10/10"
+        5,
+        "8/7"
        ],
        "flex": true
       },
       {
-       "id": 34,
+       "id": 46,
+       "pick": [
+        "a",
+        2,
+        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 3,
        "pick": [
         "p",
         6,
@@ -8260,6 +8281,7 @@
    "role": "placer",
    "how": "Repeatable: U,T for a ticket; 4U,T for any sticker",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -8622,6 +8644,7 @@
    "role": "placer",
    "how": "Dies: 2 tickets OR a sticker (so the sticker uses banked tickets)",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -8993,6 +9016,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + sticker on a creature card in your graveyard; reanimates it each turn, so leave/die/attack stickers retrigger",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -9364,6 +9388,7 @@
    "role": "placer",
    "how": "ETB: 2 tickets + any sticker",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -9728,6 +9753,7 @@
    "role": "placer",
    "how": "ETB: 1 ticket + any sticker",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -10099,6 +10125,7 @@
    "role": "placer",
    "how": "Repeatable ticket + sticker; ability stickers on creatures also add a +1/+1 counter",
    "grant": 1,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -10466,6 +10493,7 @@
    "role": "placer",
    "how": "Gives creature spells sticker kicker {1}: many stickers per game, no tickets of its own",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -10829,12 +10857,382 @@
    }
   },
   {
+   "name": "Wicker Picker (counters deck)",
+   "ci": "",
+   "legal": true,
+   "role": "placer",
+   "how": "Wicker Picker in a counters deck (Hallar, Verazol, Atraxa): tickets are counters you can proliferate, and counter-themed stickers get a bonus",
+   "grant": 0,
+   "guide": "Twelve counter-relevant sheets: Brushwagg (persist), Elephant Meteor (proliferate), Dead Squirrel (infect), Juggler (bolster), Coward Parade (mentor), Bamboozle (tickets, undying), Seltzer (monstrosity), Tourist Laser (outlast, 7 tickets), Elder Kitty, Ogre Bupkis, Angel Flame (heroic), Lightning Mage (landfall).",
+   "banks": {
+    "0": {
+     "budget": 0,
+     "ev": 0.0,
+     "picks": [
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 3,
+       "pick": [
+        "a",
+        2,
+        "Menace"
+       ],
+       "flex": true
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        2,
+        "Sacrifice this permanent: Draw two cards."
+       ],
+       "flex": true
+      },
+      {
+       "id": 18,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, you get a ticket."
+       ],
+       "flex": true
+      },
+      {
+       "id": 21,
+       "pick": [
+        "a",
+        2,
+        "Outlast {1}"
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ],
+       "flex": true
+      },
+      {
+       "id": 48,
+       "pick": [
+        "a",
+        2,
+        "Landfall \u2014 Whenever a land enters under your control, put a +1/+1 counter on this permanent."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        2,
+        "Bushido 2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "2": {
+     "budget": 2,
+     "ev": 12.4,
+     "picks": [
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 48,
+       "pick": [
+        "a",
+        2,
+        "Landfall \u2014 Whenever a land enters under your control, put a +1/+1 counter on this permanent."
+       ]
+      },
+      {
+       "id": 18,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, you get a ticket."
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ]
+      },
+      {
+       "id": 40,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, put a +1/+1 counter on it."
+       ]
+      },
+      {
+       "id": 45,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {2}. Spend this mana only to cast creature spells."
+       ]
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        2,
+        "Sacrifice this permanent: Draw two cards."
+       ]
+      },
+      {
+       "id": 21,
+       "pick": [
+        "a",
+        2,
+        "Outlast {1}"
+       ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "a",
+        2,
+        "Menace"
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "4": {
+     "budget": 4,
+     "ev": 14.82,
+     "picks": [
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "a",
+        3,
+        "Persist"
+       ]
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        3,
+        "Whenever this creature attacks, proliferate."
+       ]
+      },
+      {
+       "id": 18,
+       "pick": [
+        "a",
+        3,
+        "Undying"
+       ]
+      },
+      {
+       "id": 21,
+       "pick": [
+        "a",
+        3,
+        "When this permanent dies, you get seven tickets."
+       ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 48,
+       "pick": [
+        "a",
+        2,
+        "Landfall \u2014 Whenever a land enters under your control, put a +1/+1 counter on this permanent."
+       ]
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        3,
+        "Double strike"
+       ],
+       "flex": true
+      },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "6": {
+     "budget": 6,
+     "ev": 14.99,
+     "picks": [
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "a",
+        3,
+        "Persist"
+       ]
+      },
+      {
+       "id": 7,
+       "pick": [
+        "a",
+        3,
+        "Whenever this creature attacks, proliferate."
+       ]
+      },
+      {
+       "id": 18,
+       "pick": [
+        "a",
+        3,
+        "Undying"
+       ]
+      },
+      {
+       "id": 21,
+       "pick": [
+        "a",
+        3,
+        "When this permanent dies, you get seven tickets."
+       ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ]
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ]
+      },
+      {
+       "id": 48,
+       "pick": [
+        "a",
+        2,
+        "Landfall \u2014 Whenever a land enters under your control, put a +1/+1 counter on this permanent."
+       ]
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        3,
+        "Double strike"
+       ],
+       "flex": true
+      }
+     ]
+    }
+   }
+  },
+  {
    "name": "Scavenger Hunt",
    "ci": "",
    "legal": false,
    "role": "placer",
    "how": "Attraction prize (all 6 versions): 2 tickets + any sticker",
    "grant": 2,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -11199,6 +11597,7 @@
    "role": "placer",
    "how": "Attraction prize (all 6 versions): 3 tickets + any sticker",
    "grant": 3,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -11561,12 +11960,13 @@
    "ci": "R",
    "legal": true,
    "role": "name",
-   "how": "Damage = number of o's in its name stickers",
+   "how": "Damage = number of o's in all its name stickers, and it re-triggers whenever you add another, so you want several o-heavy stickers per draw",
    "grant": 0,
+   "guide": "Guide pick: the ten sheets with a 2+ o sticker (Contortionist, Loxodon, Notorious have three).",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 2.71,
+     "ev": 6.9,
      "picks": [
       {
        "id": 15,
@@ -11633,28 +12033,26 @@
        ]
       },
       {
-       "id": 38,
+       "id": 34,
        "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Blood"
+       ]
       },
       {
-       "id": 26,
+       "id": 11,
        "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Doom"
+       ]
       }
      ]
     },
     "2": {
      "budget": 2,
-     "ev": 2.71,
+     "ev": 6.9,
      "picks": [
       {
        "id": 15,
@@ -11721,28 +12119,26 @@
        ]
       },
       {
-       "id": 38,
+       "id": 34,
        "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Blood"
+       ]
       },
       {
-       "id": 26,
+       "id": 11,
        "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Doom"
+       ]
       }
      ]
     },
     "4": {
      "budget": 4,
-     "ev": 2.71,
+     "ev": 6.9,
      "picks": [
       {
        "id": 15,
@@ -11809,28 +12205,26 @@
        ]
       },
       {
-       "id": 38,
+       "id": 34,
        "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Blood"
+       ]
       },
       {
-       "id": 26,
+       "id": 11,
        "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Doom"
+       ]
       }
      ]
     },
     "6": {
      "budget": 6,
-     "ev": 2.71,
+     "ev": 6.9,
      "picks": [
       {
        "id": 15,
@@ -11897,22 +12291,20 @@
        ]
       },
       {
-       "id": 38,
+       "id": 47,
        "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Robot"
+       ]
       },
       {
-       "id": 26,
+       "id": 11,
        "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Doom"
+       ]
       }
      ]
     }
@@ -11925,25 +12317,26 @@
    "role": "name",
    "how": "Gain life = unique vowels on the name sticker",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -11979,19 +12372,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12016,22 +12409,22 @@
     },
     "2": {
      "budget": 2,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12067,19 +12460,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12104,22 +12497,22 @@
     },
     "4": {
      "budget": 4,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12155,19 +12548,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12192,22 +12585,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12251,11 +12644,11 @@
        ]
       },
       {
-       "id": 12,
+       "id": 18,
        "pick": [
         "n",
         0,
-        "Narrow-Minded"
+        "Phyrexian"
        ]
       },
       {
@@ -12285,27 +12678,28 @@
    "ci": "R",
    "legal": true,
    "role": "name",
-   "how": "Add R for each unique vowel on the name sticker",
+   "how": "Add R for each unique vowel on the name sticker (Y counts)",
    "grant": 0,
+   "guide": "The standout sticker card for Commander: with the nine 4+ vowel sheets it always nets mana. Delusionary has all six vowels for six red. Pairs with Cloudstone Curio-style bounce loops.",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12341,19 +12735,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12378,22 +12772,22 @@
     },
     "2": {
      "budget": 2,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12429,19 +12823,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12466,22 +12860,22 @@
     },
     "4": {
      "budget": 4,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12517,19 +12911,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12554,22 +12948,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12613,11 +13007,11 @@
        ]
       },
       {
-       "id": 12,
+       "id": 18,
        "pick": [
         "n",
         0,
-        "Narrow-Minded"
+        "Phyrexian"
        ]
       },
       {
@@ -12649,25 +13043,26 @@
    "role": "name",
    "how": "+1/+1 counter per unique vowel on the name sticker",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12703,19 +13098,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12740,22 +13135,22 @@
     },
     "2": {
      "budget": 2,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12791,19 +13186,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12828,22 +13223,22 @@
     },
     "4": {
      "budget": 4,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12879,19 +13274,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -12916,22 +13311,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -12975,11 +13370,11 @@
        ]
       },
       {
-       "id": 12,
+       "id": 18,
        "pick": [
         "n",
         0,
-        "Narrow-Minded"
+        "Phyrexian"
        ]
       },
       {
@@ -13011,25 +13406,26 @@
    "role": "name",
    "how": "Look at X cards, X = unique vowels on the name sticker",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13065,19 +13461,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13102,22 +13498,22 @@
     },
     "2": {
      "budget": 2,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13153,19 +13549,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13190,22 +13586,22 @@
     },
     "4": {
      "budget": 4,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13241,19 +13637,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13278,22 +13674,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13337,11 +13733,11 @@
        ]
       },
       {
-       "id": 12,
+       "id": 18,
        "pick": [
         "n",
         0,
-        "Narrow-Minded"
+        "Phyrexian"
        ]
       },
       {
@@ -13373,25 +13769,26 @@
    "role": "name",
    "how": "Up to X creatures get -1/-1, X = unique vowels",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13427,19 +13824,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13464,22 +13861,22 @@
     },
     "2": {
      "budget": 2,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13515,19 +13912,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13552,22 +13949,22 @@
     },
     "4": {
      "budget": 4,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13603,19 +14000,19 @@
        ]
       },
       {
+       "id": 18,
+       "pick": [
+        "n",
+        0,
+        "Phyrexian"
+       ]
+      },
+      {
        "id": 1,
        "pick": [
         "n",
         0,
         "Guacamole"
-       ]
-      },
-      {
-       "id": 12,
-       "pick": [
-        "n",
-        0,
-        "Narrow-Minded"
        ]
       },
       {
@@ -13640,22 +14037,22 @@
     },
     "6": {
      "budget": 6,
-     "ev": 4.71,
+     "ev": 5.01,
      "picks": [
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
       {
        "id": 30,
        "pick": [
         "n",
         0,
         "Delusionary"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
        ]
       },
       {
@@ -13699,11 +14096,11 @@
        ]
       },
       {
-       "id": 12,
+       "id": 18,
        "pick": [
         "n",
         0,
-        "Narrow-Minded"
+        "Phyrexian"
        ]
       },
       {
@@ -13733,12 +14130,13 @@
    "ci": "U",
    "legal": true,
    "role": "name",
-   "how": "Tap X creatures, X = number of u's in its name stickers",
+   "how": "Tap X creatures, X = number of u's in its name stickers; re-triggers on each new sticker",
    "grant": 0,
+   "guide": "Only four sheets have a word with 2+ u's: Homunculus, Fungus, Unassuming, Unglued.",
    "banks": {
     "0": {
      "budget": 0,
-     "ev": 2.22,
+     "ev": 4.8,
      "picks": [
       {
        "id": 26,
@@ -13805,28 +14203,26 @@
        ]
       },
       {
-       "id": 19,
+       "id": 4,
        "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Urza's"
+       ]
       },
       {
-       "id": 6,
+       "id": 5,
        "pick": [
-        "a",
-        2,
-        "First strike"
-       ],
-       "flex": true
+        "n",
+        0,
+        "Misunderstood"
+       ]
       }
      ]
     },
     "2": {
      "budget": 2,
-     "ev": 2.22,
+     "ev": 4.8,
      "picks": [
       {
        "id": 26,
@@ -13893,28 +14289,26 @@
        ]
       },
       {
-       "id": 19,
+       "id": 4,
        "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Urza's"
+       ]
       },
       {
-       "id": 6,
+       "id": 5,
        "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Misunderstood"
+       ]
       }
      ]
     },
     "4": {
      "budget": 4,
-     "ev": 2.22,
+     "ev": 4.8,
      "picks": [
       {
        "id": 26,
@@ -13981,28 +14375,26 @@
        ]
       },
       {
-       "id": 19,
+       "id": 4,
        "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Urza's"
+       ]
       },
       {
-       "id": 6,
+       "id": 5,
        "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Misunderstood"
+       ]
       }
      ]
     },
     "6": {
      "budget": 6,
-     "ev": 2.22,
+     "ev": 4.8,
      "picks": [
       {
        "id": 26,
@@ -14069,22 +14461,20 @@
        ]
       },
       {
-       "id": 34,
+       "id": 13,
        "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
+        "n",
+        0,
+        "Unsanctioned"
+       ]
       },
       {
-       "id": 19,
+       "id": 35,
        "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
+        "n",
+        0,
+        "Soul"
+       ]
       }
      ]
     }
@@ -14097,6 +14487,7 @@
    "role": "name",
    "how": "+0/+2 if the name sticker has 8+ letters",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -14459,6 +14850,7 @@
    "role": "name",
    "how": "+2/+0 if the name sticker has 7 or fewer letters",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -14853,6 +15245,7 @@
    "role": "name",
    "how": "Two name stickers; +1/+1 per sticker starting with the letter you choose, so you want two sharing a first letter",
    "grant": 0,
+   "guide": "Ten sheets have a C sticker, so a C-heavy set guarantees +2/+2.",
    "banks": {
     "0": {
      "budget": 0,
@@ -15207,6 +15600,7 @@
    "role": "name",
    "how": "Protection from names starting with the sticker's first letter, so common initials (S, C, T, G, B) are best",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -15569,6 +15963,7 @@
    "role": "name",
    "how": "Creatures with 3+ words in their name get +1/+1; two-word stickers add more words",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -15959,6 +16354,7 @@
    "role": "name",
    "how": "Any name sticker works - every sheet has three, so the sheet choice is about your other sticker cards",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -16353,6 +16749,7 @@
    "role": "name",
    "how": "Any name sticker works - every sheet has three, so the sheet choice is about your other sticker cards",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -16747,6 +17144,7 @@
    "role": "name",
    "how": "Any name sticker works - every sheet has three, so the sheet choice is about your other sticker cards",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -17141,6 +17539,7 @@
    "role": "name",
    "how": "Triggers on any name sticker on a creature - every sheet has three, so the sheet choice is about your other sticker cards",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -17535,6 +17934,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -17889,6 +18289,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -18243,6 +18644,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -18597,6 +18999,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -18951,6 +19354,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -19305,6 +19709,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -19659,6 +20064,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -20013,6 +20419,7 @@
    "role": "art",
    "how": "Uses art stickers only. Every sheet has three, so pick sheets for the rest of your sticker cards.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -20367,6 +20774,7 @@
    "role": "payoff",
    "how": "Wants any stickered permanent (a free name sticker does it). Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -20721,6 +21129,7 @@
    "role": "payoff",
    "how": "Wants any stickered permanent. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -21075,6 +21484,7 @@
    "role": "payoff",
    "how": "Wants any stickered permanent. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -21429,6 +21839,7 @@
    "role": "payoff",
    "how": "Wants any stickered permanent. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -21783,6 +22194,7 @@
    "role": "payoff",
    "how": "Wants any stickered permanent. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -22137,6 +22549,7 @@
    "role": "payoff",
    "how": "Treasure whenever you place a sticker. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -22491,6 +22904,7 @@
    "role": "payoff",
    "how": "Grows whenever you place a sticker. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -22845,6 +23259,7 @@
    "role": "payoff",
    "how": "Stickers on it apply to all your creatures. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -23199,6 +23614,7 @@
    "role": "payoff",
    "how": "Grows whenever you place a sticker. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -23553,6 +23969,7 @@
    "role": "payoff",
    "how": "Ticket source. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -23907,6 +24324,7 @@
    "role": "payoff",
    "how": "Ticket source. Places no stickers itself, so use the deck-wide set.",
    "grant": 0,
+   "guide": "",
    "banks": {
     "0": {
      "budget": 2,

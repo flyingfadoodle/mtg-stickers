@@ -90,7 +90,8 @@ def letters(s):
     return re.sub(r'[^a-z]', '', s.lower())
 
 def uniq_vowels(s):
-    return len(set(letters(s)) & set('aeiou'))
+    # Unfinity reminder text: "The vowels are A, E, I, O, U, and Y."
+    return len(set(letters(s)) & set('aeiouy'))
 
 # Rough share of Commander-relevant creature names starting with each letter
 INITIAL_FREQ = {c: f for c, f in zip('SCTGBDAMRPKVWEFHLONIZUJQYX',
