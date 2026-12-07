@@ -2,7 +2,11 @@
 
 The ten best Unfinity sticker sheets for every card that uses stickers, for Commander.
 
-In constructed formats you bring at least ten different sticker sheets, and three are picked at random each game. For each card that places or cares about stickers, this site picks the ten sheets that give the best average result over all 120 possible three-sheet draws. You can adjust for how many tickets you've saved up.
+In constructed formats you bring at least ten different sticker sheets, and three are picked at random each game. How to use it:
+
+1. **Pick your sticker card.** You get the 10 best sheets for it, ranked, with the sticker to place from each.
+2. **Bring 10 sheets.** Use the recommended 10, or choose your own.
+3. **Draw 3.** A simulated game picks 3 at random, and the best sticker for your card is starred.
 
 **Live site:** https://flyingfadoodle.github.io/mtg-stickers/
 

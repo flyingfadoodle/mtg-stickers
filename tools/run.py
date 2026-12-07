@@ -242,10 +242,38 @@ def best_pick(prof, budget, sheet):
                 best, label = v, ('n', 0, n)
     return label
 
+def best_ref(prof, budget, sheet):
+    """(ref, value) of the best sticker on a sheet for this card; ref like a0/a1/p0/p1/n0..n2."""
+    best, ref = None, None
+    lim = prof.get('free_limit')
+    if 'ability' in prof['kinds']:
+        for i, a in enumerate(sheet['abilities']):
+            ok = (a['cost'] <= lim) if lim is not None else (a['cost'] <= budget)
+            if ok:
+                v = a['score'] * prof.get('ability_mult', 1) + prof.get('ability_bonus', 0) - (0 if lim is not None else TICKET_TAX * a['cost'])
+                if best is None or v > best: best, ref = v, f'a{i}'
+    if 'pt' in prof['kinds']:
+        for i, p in enumerate(sheet['pts']):
+            if p['cost'] <= budget:
+                v = prof.get('pt_fn', pt_value_generic)(p['p'], p['t']) - TICKET_TAX * p['cost']
+                if best is None or v > best: best, ref = v, f'p{i}'
+    if 'name' in prof['kinds'] and prof.get('name_fn'):
+        for i, n in enumerate(sheet['names']):
+            v = prof['name_fn'](n)
+            if best is None or v > best: best, ref = v, f'n{i}'
+    return ref, (round(best, 2) if best is not None else None)
+
+UNITS = {}
 results = []
 cache = {}
 for c in C:
     entry = {k: c[k] for k in ('name', 'ci', 'legal', 'role', 'how', 'grant', 'guide')}
+    fn = c['prof'].get('name_fn')
+    entry['unit'] = {vowels: 'unique vowels on your best name sticker', count_o: "o's across your three best name stickers",
+                     count_u: "u's across your three best name stickers", len8: 'chance a sticker has 8+ letters', len7: 'chance a sticker has 7 or fewer letters',
+                     words: 'words on your best name sticker'}.get(fn, '') if fn else ''
+    if c['prof'].get('special') == 'rocket': entry['unit'] = 'matching first letters (2 = +2/+2 guaranteed)'
+    
     entry['banks'] = {}
     for bank in BANKS:
         prof, budget = build_profile(c, bank)
@@ -274,7 +302,10 @@ for c in C:
             lab = best_pick(prof, budget, byid[i]) if not prof.get('pair_fn') else ('n', 0, ' / '.join(byid[i]['names']))
             picks.append({'id': i, 'pick': lab})
         picks.sort(key=lambda p: bool(p.get('flex')))  # flex slots last (stable)
-        entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks}
+        allmap = None
+        if not prof.get('pair_fn'):
+            allmap = {s['id']: best_ref(prof, budget, s) for s in sheets}
+        entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks, 'all': allmap}
     results.append(entry)
     print(c['name'], [p['id'] for p in entry['banks'][2]['picks']], entry['banks'][2]['ev'], flush=True)
 
