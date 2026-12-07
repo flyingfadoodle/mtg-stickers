@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sticker Sheet Optimizer — Unfinity in Commander</title>
+<style>
+:root{
+  --bg:#f6f3ec;--panel:#fffdf8;--ink:#1d1b18;--muted:#6b665d;--line:#e3ddd0;
+  --accent:#c2410c;--accent-soft:#fde7d9;--tk:#7c3aed;--tk-soft:#efe7fe;
+  --name:#0f766e;--name-soft:#d9f3ef;--pt:#1d4ed8;--pt-soft:#e0e8fd;
+  --radius:12px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#151412;--panel:#1e1c19;--ink:#efe9dd;--muted:#a39d91;--line:#34302a;
+  --accent:#fb923c;--accent-soft:#3a2416;--tk:#c4b5fd;--tk-soft:#2b2340;
+  --name:#5eead4;--name-soft:#12302c;--pt:#93c5fd;--pt-soft:#172340;}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+header{padding:36px 24px 18px;max-width:1180px;margin:0 auto}
+h1{font:800 clamp(28px,4vw,42px)/1.05 ui-serif,Georgia,serif;margin:0 0 10px;letter-spacing:-.01em}
+h1 span{color:var(--accent)}
+.lede{color:var(--muted);max-width:760px;margin:0}
+nav.tabs{display:flex;gap:6px;max-width:1180px;margin:18px auto 0;padding:0 24px}
+nav.tabs button{border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit;font-weight:600}
+nav.tabs button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{max-width:1180px;margin:0 auto;padding:18px 24px 80px}
+.controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 12px;border-bottom:1px solid var(--line)}
+.controls input[type=search]{flex:1 1 240px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.seg button{border:0;background:none;color:var(--ink);padding:8px 11px;font:inherit;cursor:pointer}
+.seg button.on{background:var(--tk-soft);color:var(--tk);font-weight:700}
+.seg.role button.on{background:var(--accent-soft);color:var(--accent)}
+label.chk{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:14px}
+.lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-right:2px}
+.grid{display:grid;gap:14px;margin-top:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:grid;grid-template-columns:92px 1fr;gap:16px}
+.card img.art{width:92px;border-radius:6px;display:block;background:var(--line);aspect-ratio:488/680}
+.card h2{font:700 19px/1.2 ui-serif,Georgia,serif;margin:0}
+.card h2 a{color:inherit;text-decoration:none}
+.card h2 a:hover{text-decoration:underline}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.tag{font-size:12px;padding:2px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.tag.warn{color:var(--accent);border-color:var(--accent)}
+.how{color:var(--muted);margin:2px 0 10px;font-size:14px}
+ol.sheets{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px}
+ol.sheets li{border:1px solid var(--line);border-radius:10px;padding:8px 10px;cursor:pointer;display:flex;gap:9px;align-items:flex-start;background:var(--bg)}
+ol.sheets li:hover{border-color:var(--accent)}
+.rank{font:700 13px/1 ui-monospace,monospace;color:var(--muted);min-width:18px;padding-top:3px}
+.sname{font-weight:650;font-size:14px;line-height:1.25}
+.take{font-size:13px;color:var(--muted);margin-top:3px;line-height:1.35}
+.k{display:inline-block;font:700 11px/1 ui-monospace,monospace;padding:3px 5px;border-radius:5px;margin-right:5px;vertical-align:1px}
+.k.f{background:var(--accent-soft);color:var(--accent)}
+li.flex{border-style:dashed}
+.k.a{background:var(--tk-soft);color:var(--tk)}.k.p{background:var(--pt-soft);color:var(--pt)}.k.n{background:var(--name-soft);color:var(--name)}
+.ev{font-size:13px;color:var(--muted);margin-top:10px}
+.empty{color:var(--muted);padding:40px 0;text-align:center}
+/* sheets tab */
+.sheetgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px;margin-top:16px}
+.sheet{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;cursor:pointer}
+.sheet h3{margin:0 0 4px;font:700 17px/1.2 ui-serif,Georgia,serif}
+.sheet .names{display:flex;gap:5px;flex-wrap:wrap;margin:4px 0 8px}
+.sheet .names span{font-size:12px;padding:2px 7px;border-radius:6px;background:var(--name-soft);color:var(--name)}
+.st{display:grid;grid-template-columns:auto 1fr auto;gap:6px 8px;font-size:13.5px;align-items:start;margin-top:6px}
+.cost{font:700 12px/1 ui-monospace,monospace;color:var(--tk);white-space:nowrap;padding-top:3px}
+.score{font:700 12px ui-monospace,monospace;color:var(--muted)}
+.note{grid-column:2/4;color:var(--muted);font-size:12.5px;margin-top:-3px}
+.pop{font-size:12px;color:var(--muted);margin-top:10px}
+/* modal */
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);max-width:720px;width:calc(100% - 32px);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dlg{display:grid;grid-template-columns:240px 1fr;gap:18px;padding:20px}
+.dlg img{width:100%;border-radius:10px;background:var(--line)}
+.dlg h3{margin:0 0 6px;font:700 20px/1.2 ui-serif,Georgia,serif}
+.x{position:absolute;right:12px;top:8px;border:0;background:none;color:var(--muted);font-size:24px;cursor:pointer}
+article.method{max-width:780px}
+article.method h2{font:700 22px ui-serif,Georgia,serif;margin:26px 0 6px}
+article.method p,article.method li{color:var(--ink)}
+article.method code{background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+footer{max-width:1180px;margin:0 auto;padding:0 24px 40px;color:var(--muted);font-size:13px}
+@media (max-width:640px){.card{grid-template-columns:1fr}.card img.art{width:120px}.dlg{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>The best 10 <span>sticker sheets</span> for every sticker card</h1>
+  <p class="lede">In Commander you bring ten different Unfinity sticker sheets and three are picked at random each game. For every card that places or cares about stickers, this page picks the ten sheets that give the best result on average across all 120 possible three-sheet draws.</p>
+</header>
+<nav class="tabs">
+  <button data-tab="cards" class="on">By card</button>
+  <button data-tab="sheets">All 48 sheets</button>
+  <button data-tab="method">How it's scored</button>
+</nav>
+<main>
+  <section id="tab-cards">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search cards or sheets…" autocomplete="off">
+      <span class="lbl">Saved tickets</span>
+      <div class="seg" id="bank"></div>
+      <div class="seg role" id="role"></div>
+      <label class="chk"><input type="checkbox" id="legal"> Commander-legal only</label>
+    </div>
+    <div class="grid" id="cards"></div>
+  </section>
+  <section id="tab-sheets" hidden>
+    <div class="controls">
+      <input type="search" id="q2" placeholder="Search sticker text…" autocomplete="off">
+      <span class="lbl">Sort</span>
+      <div class="seg" id="sort"></div>
+    </div>
+    <div class="sheetgrid" id="sheetgrid"></div>
+  </section>
+  <section id="tab-method" hidden>
+    <article class="method" id="method"></article>
+  </section>
+</main>
+<dialog id="dlg"><button class="x" onclick="dlg.close()" aria-label="Close">×</button><div class="dlg" id="dlgbody"></div></dialog>
+<footer>Card data from Scryfall. Images © Wizards of the Coast. Unofficial fan tool, not affiliated with Wizards of the Coast.</footer>
+<script>
+const DATA = __DATA__;
+const S = Object.fromEntries(DATA.sheets.map(s => [s.id, s]));
+const ROLES = {all:'All', placer:'Places any sticker', name:'Name stickers', art:'Art stickers', payoff:'Payoffs'};
+const ROLE_TAG = {placer:'Places stickers', name:'Name-sticker card', art:'Art-sticker card', payoff:'Payoff / ticket source'};
+let st = {bank:'2', role:'all', legal:false, q:'', q2:'', sort:'popular'};
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+const img = (name, v='small') => `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${v}`;
+const simg = (id, v='normal') => `https://api.scryfall.com/cards/sunf/${id}?format=image&version=${v}`;
+const sfl = name => `https://scryfall.com/search?q=${encodeURIComponent('!"'+name+'"')}`;
+
+// popularity of each sheet across playable placer cards at bank 2
+const POP = {};
+DATA.cards.forEach(c => c.banks['2'].picks.forEach(p => POP[p.id] = (POP[p.id]||0) + 1));
+
+function seg(el, opts, key, render){
+  el.innerHTML = Object.entries(opts).map(([v,l]) => `<button data-v="${v}" class="${st[key]==v?'on':''}">${l}</button>`).join('');
+  el.onclick = e => { const b = e.target.closest('button'); if(!b) return; st[key] = b.dataset.v; seg(el, opts, key, render); render(); };
+}
+function pickHTML(p){
+  if(!p) return '';
+  const [k,c,t] = p;
+  const lab = k==='a' ? 'ABILITY' : k==='p' ? 'P/T' : 'NAME';
+  return `<span class="k ${k}">${lab}${c? ' · '+c+' TK':''}</span>${esc(t)}`;
+}
+function renderCards(){
+  const q = st.q.toLowerCase();
+  const list = DATA.cards.filter(c => (st.role==='all' || c.role===st.role) && (!st.legal || c.legal) &&
+    (!q || c.name.toLowerCase().includes(q) || c.banks[st.bank].picks.some(p => S[p.id].name.toLowerCase().includes(q))));
+  const el = document.getElementById('cards');
+  if(!list.length){ el.innerHTML = '<p class="empty">No cards match.</p>'; return; }
+  el.innerHTML = list.map(c => {
+    const b = c.banks[st.bank];
+    const tags = [`<span class="tag">${ROLE_TAG[c.role]}</span>`,
+      c.grant ? `<span class="tag">Gives ${c.grant} TK</span>` : '',
+      `<span class="tag">Budget ${b.budget} TK</span>`,
+      c.legal ? '' : '<span class="tag warn">Not Commander-legal (acorn)</span>'].join('');
+    return `<div class="card">
+      <a href="${sfl(c.name)}" target="_blank" rel="noopener"><img class="art" loading="lazy" src="${img(c.name)}" alt="${esc(c.name)}"></a>
+      <div><h2><a href="${sfl(c.name)}" target="_blank" rel="noopener">${esc(c.name)}</a></h2>
+      <div class="meta">${tags}</div>
+      <p class="how">${esc(c.how)}</p>
+      <ol class="sheets">${b.picks.map((p,i) => `<li data-sheet="${p.id}"><span class="rank">${i+1}</span><div><div class="sname">${esc(S[p.id].name)}</div><div class="take">${p.flex?'<span class="k f">FLEX</span>':''}${pickHTML(p.pick)}</div></div></li>`).join('')}</ol>
+      ${b.picks.some(p=>p.flex)?`<div class="ev">Dashed sheets are flex slots. They never decide a draw for this card, so they hold the strongest general sheets for your other sticker cards.</div>`:''}<div class="ev">Average value of a random three-sheet draw: <b>${b.ev}</b>${c.role==='name'?' (in that card\'s own units, e.g. unique vowels)':''}</div></div></div>`;
+  }).join('');
+}
+function stickerRows(s){
+  return s.abilities.map(a => `<span class="cost">${a.cost} TK</span><span>${esc(a.text)}</span><span class="score">${a.score}/10</span>${a.note?`<span class="note">${esc(a.note)}</span>`:''}`).join('') +
+    s.pts.map(p => `<span class="cost">${p.cost} TK</span><span><span class="k p">P/T</span>${p.p}/${p.t}</span><span></span>`).join('');
+}
+function renderSheets(){
+  const q = st.q2.toLowerCase();
+  let list = DATA.sheets.filter(s => !q || JSON.stringify(s).toLowerCase().includes(q));
+  const best = s => Math.max(...s.abilities.map(a=>a.score));
+  if(st.sort==='popular') list.sort((a,b)=>(POP[b.id]||0)-(POP[a.id]||0) || best(b)-best(a));
+  else if(st.sort==='best') list.sort((a,b)=>best(b)-best(a));
+  else list.sort((a,b)=>a.id-b.id);
+  document.getElementById('sheetgrid').innerHTML = list.map(s => `<div class="sheet" data-sheet="${s.id}">
+    <h3>${esc(s.name)}</h3><div class="names">${s.names.map(n=>`<span>${esc(n)}</span>`).join('')}</div>
+    <div class="st">${stickerRows(s)}</div>
+    <div class="pop">#${s.id} · in the top 10 for ${POP[s.id]||0} of ${DATA.cards.length} cards (2 saved tickets)</div></div>`).join('');
+}
+function openSheet(id){
+  const s = S[id];
+  const users = DATA.cards.filter(c => c.banks[st.bank].picks.some(p=>p.id==id)).map(c=>c.name);
+  document.getElementById('dlgbody').innerHTML = `<img src="${simg(id)}" alt="${esc(s.name)} sticker sheet">
+    <div><h3>${esc(s.name)}</h3><div class="sheet" style="padding:0;border:0;cursor:default"><div class="names">${s.names.map(n=>`<span>${esc(n)}</span>`).join('')}</div>
+    <div class="st">${stickerRows(s)}</div></div>
+    <p class="pop">Art stickers aren't listed: they have no rules text.</p>
+    <p class="pop"><b>In the top 10 for:</b> ${users.length? users.map(esc).join(', ') : 'none'}</p>
+    <p class="pop"><a href="https://scryfall.com/card/sunf/${id}" target="_blank" rel="noopener">View on Scryfall ↗</a></p></div>`;
+  dlg.showModal();
+}
+document.addEventListener('click', e => { const s = e.target.closest('[data-sheet]'); if(s) openSheet(+s.dataset.sheet); });
+document.querySelector('nav.tabs').onclick = e => {
+  const b = e.target.closest('button'); if(!b) return;
+  document.querySelectorAll('nav.tabs button').forEach(x => x.classList.toggle('on', x===b));
+  ['cards','sheets','method'].forEach(t => document.getElementById('tab-'+t).hidden = t!==b.dataset.tab);
+};
+document.getElementById('q').oninput = e => { st.q = e.target.value; renderCards(); };
+document.getElementById('q2').oninput = e => { st.q2 = e.target.value; renderSheets(); };
+document.getElementById('legal').onchange = e => { st.legal = e.target.checked; renderCards(); };
+seg(document.getElementById('bank'), {0:'0',2:'2',4:'4',6:'6'}, 'bank', () => { renderCards(); });
+seg(document.getElementById('role'), ROLES, 'role', renderCards);
+seg(document.getElementById('sort'), {popular:'Most picked', best:'Best ability', id:'Sheet #'}, 'sort', renderSheets);
+document.getElementById('method').innerHTML = __METHOD__;
+renderCards(); renderSheets();
+</script>
+</body>
+</html>

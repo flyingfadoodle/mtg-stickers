@@ -1,1 +1,22 @@
 # mtg-stickers
+
+The ten best Unfinity sticker sheets for every card that uses stickers, for Commander.
+
+In constructed formats you bring at least ten different sticker sheets, and three are picked at random each game. For each card that places or cares about stickers, this site picks the ten sheets that give the best average result over all 120 possible three-sheet draws. You can adjust for how many tickets you've saved up.
+
+**Live site:** https://flyingfadoodle.github.io/mtg-stickers/
+
+## Rebuild
+
+```
+cd tools
+python3 run.py     # scores every sheet for every card -> results.json
+python3 build.py   # writes ../index.html
+```
+
+- `tools/sheets_raw.txt`: the 48 sheets' ability and P/T stickers, from Scryfall
+- `tools/model.py`: Commander scores for each ability sticker (`ABILITY_SCORES`), P/T valuation, and the optimizer
+- `tools/run.py`: each card's profile (which sticker types it can place, tickets it gives, special rules) and the batch run
+- `tools/template.html` and `tools/method.html`: the page
+
+Card data comes from Scryfall. Unofficial fan project, not affiliated with Wizards of the Coast.

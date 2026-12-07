@@ -1,0 +1,48 @@
+23|Ancestral Hot Dog Minotaur|** — Afflict 2 ;; *** — Flying ;; ** — 1/4 ;; ***** — 8/6
+7|Carnival Elephant Meteor|** — Sacrifice this permanent: Draw two cards. ;; *** — Whenever this creature attacks, proliferate. ;; ** — 4/1 ;; ***** — 8/7
+15|Contortionist Otter Storm|** — {T}: Target creature gains haste until end of turn. ;; **** — Deathtouch, lifelink ;; ** — 5/1 ;; *** — 3/5
+28|Cool Fluffy Loxodon|** — When this permanent leaves the battlefield, draw a card. ;; ***** — Whenever a creature enters under your control, this permanent becomes a 13/13 Eldrazi creature in addition to its other types until end of turn. ;; ** — 4/2 ;; **** — 5/6
+22|Cursed Firebreathing Yogurt|** — Prowess, prowess ;; ***** — {2}, {T}: This permanent deals 2 damage to any target. ;; ** — 4/2 ;; **** — 4/8
+14|Deep-Fried Plague Myr|** — Whenever this creature attacks, scry 1. ;; *** — Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment. ;; *** — 4/5 ;; **** — 8/4
+21|Demonic Tourist Laser|** — Outlast {1} ;; *** — When this permanent dies, you get seven *. ;; ** — 1/4 ;; ***** — 9/6
+1|Eldrazi Guacamole Tightrope|** — Haste ;; ***** — You may cast this card from your graveyard by paying 2 life in addition to paying its other costs. ;; ** — 1/4 ;; *** — 5/3
+46|Elemental Time Flamingo|** — Exile this permanent: You may cast target nonland card from your graveyard this turn. ;; **** — Whenever a creature you control dies, each opponent loses 1 life and you gain 1 life. ;; ** — 1/5 ;; *** — 5/4
+19|Eternal Acrobat Toast|** — Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control. ;; *** — {T}: Untap another target permanent. ;; *** — 4/4 ;; ***** — 7/8
+24|Familiar Beeble Mascot|** — Whenever this creature attacks, untap target permanent. ;; **** — Whenever a creature enters under your control, creatures you control get +1/+1 until end of turn. ;; ** — 2/3 ;; *** — 5/3
+32|Geek Lotus Warrior|** — {2}: This creature gets +2/+0 until end of turn. ;; **** — Whenever a creature enters under your control, this permanent deals 2 damage to target player. ;; ** — 4/1 ;; *** — 3/6
+25|Giant Mana Cake|** — When this permanent leaves the battlefield, create two Food tokens. ;; **** — When this permanent dies, destroy target nonland permanent. ;; ** — 3/3 ;; *** — 6/2
+17|Goblin Coward Parade|** — Mentor ;; *** — When this permanent leaves the battlefield, you may destroy target creature with power 4 or greater. ;; ** — 2/3 ;; **** — 8/4
+8|Happy Dead Squirrel|** — {T}: Add {C}{C}. Spend this mana only to cast noncreature spells. ;; *** — Infect ;; ** — 3/2 ;; **** — 4/7
+20|Jetpack Death Seltzer|** — Trample ;; *** — {3}: Monstrosity 3. ;; *** — 2/7 ;; **** — 6/5
+5|Misunderstood Trapeze Elf|** — Whenever you cast a spell, this creature gets +X/+X until end of turn, where X is the amount of generic mana in that spell's mana cost. ;; *** — Hexproof ;; ** — 4/2 ;; **** — 6/6
+11|Mystic Doom Sandwich|** — Lifelink ;; *** — This creature must be blocked if able. Whenever this creature becomes blocked, it gets +1/+1 until end of turn for each creature blocking it. ;; ** — 1/4 ;; ***** — 6/8
+12|Narrow-Minded Baloney Fireworks|** — Whenever this creature attacks, you gain 2 life. ;; *** — Vigilance, reach ;; ** — 2/4 ;; ***** — 7/7
+3|Night Brushwagg Ringmaster|** — Menace ;; *** — Persist ;; ** — 2/3 ;; ****** — 10/10
+41|Notorious Sliver War|** — {5}: Creatures you control get +1/+1 until end of turn. ;; *** — Protection from creatures with two or more creature types ;; ** — 3/3 ;; ***** — 9/6
+18|Phyrexian Midway Bamboozle|** — Whenever this creature attacks, you get *. ;; *** — Undying ;; ** — 4/2 ;; ***** — 6/9
+30|Playable Delusionary Hydra|** — {T}: Draw a card, then discard a card. ;; **** — Whenever this creature attacks, you gain 3 life and draw a card. ;; ** — 1/5 ;; *** — 4/4
+33|Primal Elder Kitty|** — {1}: This creature gets +1/-1 until end of turn. ;; *** — When this creature dies, you may put X +1/+1 counters on target creature, where X is this creature's power. ;; ** — 5/1 ;; **** — 4/7
+34|Sassy Gremlin Blood|** — Whenever this creature attacks, create a Treasure token. ;; ***** — {3}: Target creature gains flying until end of turn. ;; ** — 3/2 ;; ****** — 10/10
+9|Slimy Burrito Illusion|** — Bushido 2 ;; *** — Double strike ;; ** — 2/4 ;; **** — 5/6
+26|Snazzy Aether Homunculus|** — {1}: Target creature gains all creature types until end of turn. ;; *** — Magecraft — Whenever you cast or copy an instant or sorcery spell, draw a card. ;; ** — 2/4 ;; ***** — 8/7
+29|Space Fungus Snickerdoodle|** — Skulk ;; *** — Battle cry ;; ** — 3/2 ;; ***** — 6/8
+10|Spooky Clown Mox|** — Vigilance ;; **** — {1}, {T}: Tap target creature. ;; ** — 1/5 ;; *** — 5/4
+27|Squid Fire Knight|** — {T}: The next time target player would roll one or more dice this turn, instead they roll that many dice plus one, then you choose one of those rolls to ignore. ;; *** — Protection from odd mana values ;; ** — 4/1 ;; **** — 6/6
+37|Squishy Sphinx Ninja|** — Ward {2} ;; **** — Provoke ;; *** — 5/3 ;; ***** — 7/7
+16|Sticky Kavu Daredevil|** — Whenever this permanent dies, you may return target creature to its owner's hand. ;; **** — Whenever this creature attacks, creatures you control get +1/+1 until end of turn. ;; ** — 3/3 ;; *** — 2/6
+44|Trained Blessed Mind|** — {T}: Exile target card from a graveyard. ;; *** — Threshold — As long as seven or more cards are in your graveyard, this creature gets +4/+0 and has trample. ;; ** — 4/2 ;; ***** — 6/9
+2|Trendy Circus Pirate|** — Deathtouch ;; ***** — Whenever this creature deals combat damage to a player, create that many 1/1 green Squirrel creature tokens. ;; ** — 5/1 ;; *** — 3/6
+36|Unassuming Gelatinous Serpent|** — When this permanent dies, return target noncreature, nonland card from your graveyard to your hand. ;; **** — Whenever this creature deals combat damage to a player, that player mills twice that many cards. ;; ** — 2/3 ;; *** — 7/2
+45|Unglued Pea-Brained Dinosaur|** — {T}: Add {2}. Spend this mana only to cast creature spells. ;; **** — At the beginning of combat on your turn, target noncreature artifact you control becomes a 4/4 artifact creature with flying until end of turn. ;; ** — 2/4 ;; ***** — 8/6
+39|Unhinged Beast Hunt|** — {T}: You gain 1 life. ;; **** — Whenever this creature attacks, tap each creature an opponent controls with the same power and/or same toughness as this creature. ;; ** — 4/1 ;; *** — 2/6
+38|Unique Charmed Pants|** — {T}: Add one mana of any color. ;; *** — Whenever this creature attacks, if it's not a Brushwagg, it gets +X/+0 until end of turn, where X is the number of supertypes, card types, and subtypes it has. ;; ** — 5/1 ;; **** — 4/8
+13|Unsanctioned Ancient Juggler|** — Whenever this creature attacks, bolster 1. ;; **** — Indestructible ;; ** — 3/2 ;; *** — 5/4
+47|Unstable Robot Dragon|** — {1}: Switch this creature's power and toughness until end of turn. ;; **** — Whenever this creature attacks, it gets +5/+5 until end of turn. ;; ** — 3/2 ;; *** — 2/7
+4|Urza's Dark Cannonball|** — Exalted, exalted ;; *** — Shadow ;; ** — 1/5 ;; **** — 7/4
+43|Vampire Champion Fury|** — Hellbent — This creature gets +3/+3 as long as you have no cards in hand. ;; **** — {2}, Sacrifice this creature: It deals X damage divided as you choose among any number of target creatures, where X is its power. ;; ** — 1/5 ;; *** — 6/3
+42|Weird Angel Flame|** — Heroic — Whenever you cast a spell that targets this permanent, put two +1/+1 counters on it. ;; *** — Protection from even mana values ;; ** — 2/3 ;; ***** — 7/8
+48|Werewolf Lightning Mage|** — Landfall — Whenever a land enters under your control, put a +1/+1 counter on this permanent. ;; **** — Whenever a creature blocks this creature, that creature gets -4/-4 until end of turn. ;; ** — 4/1 ;; *** — 3/5
+40|Wild Ogre Bupkis|** — Whenever this creature attacks, put a +1/+1 counter on it. ;; *** — Metalcraft — This permanent has protection from noncreature permanents as long as you control three or more artifacts. ;; ** — 5/1 ;; **** — 7/4
+31|Wrinkly Monkey Shenanigans|** — {1}: Target creature can't block this creature this turn. ;; **** — Morbid — At the beginning of each end step, if a creature died this turn and this permanent is a creature, put a -1/-1 counter on this permanent and draw a card. ;; ** — 2/4 ;; *** — 7/2
+35|Yawgmoth Merfolk Soul|** — When this permanent leaves the battlefield, target player discards a card. ;; ***** — When this permanent leaves the battlefield, create five 1/1 white Clown Robot artifact creature tokens. ;; ** — 3/3 ;; **** — 6/5
+6|Zombie Cheese Magician|** — First strike ;; **** — Whenever this creature deals combat damage to a player, draw that many cards. ;; ** — 3/3 ;; *** — 6/2

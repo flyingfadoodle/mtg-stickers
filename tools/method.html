@@ -1,0 +1,36 @@
+<h2>The rules being optimized</h2>
+<p>In constructed formats, including Commander, you start with at least ten <b>different</b> sticker sheets, reveal them, and three are chosen at random for each game. You can only place a sticker when a card tells you to. Name and art stickers are free. Ability and power/toughness stickers cost 2–6 tickets. Ability stickers add text. Power/toughness stickers set base P/T, and only the top one counts.</p>
+
+<h2>How a sheet set is chosen</h2>
+<ol>
+<li>Every sticker gets a value <b>for the specific card</b> placing it. That card limits which types it can place, how many tickets you have, and what it rewards, such as unique vowels, letter counts, or a P/T total.</li>
+<li>A three-sheet draw is worth the best sticker you could place from it. For repeatable placers (Bioluminary, Prize Wall, Park Bleater, Tusk and Whiskers, Costume Shop, Wicker Picker), it's worth the best two stickers combined.</li>
+<li>The ten sheets chosen are the ones with the highest <b>average draw value over all 120 three-sheet combinations</b>. The search starts with the best individual sheets, then swaps sheets in and out until no single swap helps. When sheets are tied, the one that's stronger for a general sticker deck wins.</li>
+</ol>
+
+<h2>Flex slots</h2>
+<p>For a card that places one sticker, the two weakest of your ten sheets can never be the best sheet in a three-sheet draw, so they never change the outcome. For repeatable placers, the weakest one never does. Those slots are marked <b>FLEX</b> and hold the strongest general sheets for the rest of your sticker cards. Swap them freely. For cards where any name or art sticker works, every slot is flex.</p>
+
+<h2>Tickets</h2>
+<p><b>Saved tickets</b> are tickets you already have from other sources (Ticket Turbotubes, Prize Wall, Blorbian Buddy, earlier triggers). Each card's budget is the tickets it gives plus your saved tickets, capped at 6. With 0 saved, a card that gives 1 ticket can only place name and art stickers. Use the toggle to match your deck. Each ticket spent also costs a small penalty (0.15 points), so a cheap sticker wins when two are about equal.</p>
+
+<h2>Sticker values (Commander lens)</h2>
+<ul>
+<li><b>Ability stickers</b> are scored 0–10 by hand for a 4-player Commander game. Stickers that work on <i>any</i> nonland permanent rank high, because noncreatures have no summoning sickness and are hard to remove. Examples: mana from <i>Unique Charmed Pants</i> / <i>Happy Dead Squirrel</i> / <i>Unglued Pea-Brained Dinosaur</i>, Magecraft card draw, untap a permanent, death or leave triggers. Protection and evasion for your commander come next: indestructible, hexproof, double strike, shadow. All scores are on the <i>All 48 sheets</i> tab.</li>
+<li><b>P/T stickers</b> are valued as the upgrade over a typical 3/3 target: +0.8 per point of power and +0.4 per point of toughness. <i>Ambassador Blorpityblorpboop</i> counts their raw total instead, and <i>Animate Object</i> starts from 0/0.</li>
+<li><b>Name stickers</b> are the three words of each sheet's name ("Hot Dog" is a single sticker). Name cards are scored on what they count: unique vowels, o's, u's, letter length, first letter, or word count.</li>
+<li><b>Art stickers</b> have no rules text, and every sheet has three. Art-only cards and payoffs that place no stickers get the deck-wide set, because the sheet choice really depends on your other sticker cards.</li>
+</ul>
+
+<h2>Card-specific adjustments</h2>
+<ul>
+<li><b>Scampire</b> brings a stickered creature card back from your graveyard each turn and exiles it at end of turn. Stickers that trigger on dying or leaving the battlefield fire every time, so they get +3.</li>
+<li><b>Clandestine Chameleon</b> gains every ability sticker you own, so ability stickers are worth 1.4× as much.</li>
+<li><b>Tusk and Whiskers</b> adds a +1/+1 counter whenever it places an ability sticker.</li>
+<li><b>Pin Collection</b> places an ability sticker for free up to cost X. Here X = 2 plus your saved tickets, standing in for spare mana.</li>
+<li><b>_____ _____ Rocketship</b> wants two name stickers that start with the same letter.</li>
+<li><b>Lineprancers</b> can only place power/toughness stickers.</li>
+</ul>
+
+<h2>Caveats</h2>
+<p>Ability scores are judgment calls. Change them in <code>model.py</code> and rerun <code>run.py</code> to rebuild the page. Hat art (for <i>Haberthrasher</i>) isn't in Scryfall's data, so it isn't scored. Sticker sheets reprinted in Secret Lair drops have art stickers only, so they don't change any result. Pauper, Legacy and Vintage banned all sticker cards in May 2024. Commander did not.</p>
