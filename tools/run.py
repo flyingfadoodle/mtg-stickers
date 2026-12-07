@@ -245,11 +245,13 @@ for c in C:
         picks = []
         for i in ids:
             if i in flexset and c['role'] not in ('art', 'payoff'):
-                lab = best_pick(GENERAL, min(6, 2 + bank), SHEETS[[s['id'] for s in SHEETS].index(i)])
+                fb = budget if (budget >= 2 and c['role'] == 'placer') else min(6, 2 + bank)
+                lab = best_pick(GENERAL, fb, SHEETS[[s['id'] for s in SHEETS].index(i)])
                 picks.append({'id': i, 'pick': lab, 'flex': True})
                 continue
             lab = best_pick(prof, budget, byid[i]) if not prof.get('pair_fn') else ('n', 0, ' / '.join(byid[i]['names']))
             picks.append({'id': i, 'pick': lab})
+        picks.sort(key=lambda p: bool(p.get('flex')))  # flex slots last (stable)
         entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks}
     results.append(entry)
     print(c['name'], [p['id'] for p in entry['banks'][2]['picks']], entry['banks'][2]['ev'], flush=True)

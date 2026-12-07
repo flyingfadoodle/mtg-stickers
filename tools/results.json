@@ -1839,24 +1839,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -1871,6 +1853,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -2114,24 +2114,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        2,
-        "First strike"
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature attacks, bolster 1."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -2146,6 +2128,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -2170,30 +2170,12 @@
        ]
       },
       {
-       "id": 8,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "p",
         5,
         "7/8"
        ]
-      },
-      {
-       "id": 9,
-       "pick": [
-        "a",
-        3,
-        "Double strike"
-       ],
-       "flex": true
       },
       {
        "id": 41,
@@ -2234,6 +2216,24 @@
         5,
         "7/8"
        ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        3,
+        "Double strike"
+       ],
+       "flex": true
       }
      ]
     },
@@ -2274,24 +2274,6 @@
        ]
       },
       {
-       "id": 8,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
-       ],
-       "flex": true
-      },
-      {
-       "id": 9,
-       "pick": [
-        "a",
-        3,
-        "Double strike"
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "p",
@@ -2322,6 +2304,24 @@
         5,
         "8/7"
        ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        3,
+        "Double strike"
+       ],
+       "flex": true
       }
      ]
     },
@@ -2362,24 +2362,6 @@
        ]
       },
       {
-       "id": 8,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
-       ],
-       "flex": true
-      },
-      {
-       "id": 9,
-       "pick": [
-        "a",
-        3,
-        "Double strike"
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "p",
@@ -2410,6 +2392,24 @@
         5,
         "8/7"
        ]
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        3,
+        "Double strike"
+       ],
+       "flex": true
       }
      ]
     }
@@ -2830,15 +2830,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "a",
@@ -2861,6 +2852,15 @@
         2,
         "Deathtouch"
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -3288,24 +3288,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -3320,6 +3302,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -3659,24 +3659,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -3691,6 +3673,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -3934,6 +3934,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -3950,22 +3966,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -4102,24 +4102,6 @@
        ]
       },
       {
-       "id": 3,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
-       "id": 34,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
        "id": 6,
        "pick": [
         "a",
@@ -4142,6 +4124,24 @@
         4,
         "When this permanent dies, destroy target nonland permanent."
        ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       }
      ]
     },
@@ -4190,24 +4190,6 @@
        ]
       },
       {
-       "id": 3,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
-       "id": 34,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
        "id": 6,
        "pick": [
         "a",
@@ -4230,6 +4212,24 @@
         4,
         "When this permanent dies, destroy target nonland permanent."
        ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       }
      ]
     }
@@ -4296,6 +4296,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -4312,22 +4328,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -4756,15 +4756,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "a",
@@ -4787,6 +4778,15 @@
         2,
         "Deathtouch"
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -5057,8 +5057,8 @@
        "id": 4,
        "pick": [
         "a",
-        2,
-        "Exalted, exalted"
+        3,
+        "Shadow"
        ],
        "flex": true
       }
@@ -5394,6 +5394,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -5410,22 +5426,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -5758,6 +5758,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -5774,22 +5790,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -6122,24 +6122,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        2,
-        "First strike"
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature attacks, bolster 1."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -6154,6 +6136,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -6228,9 +6228,9 @@
       {
        "id": 35,
        "pick": [
-        "p",
-        4,
-        "6/5"
+        "a",
+        5,
+        "When this permanent leaves the battlefield, create five 1/1 white Clown Robot artifact creature tokens."
        ],
        "flex": true
       },
@@ -6582,24 +6582,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -6614,6 +6596,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -6849,24 +6849,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
-       "id": 8,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
-       ],
-       "flex": true
-      },
-      {
        "id": 4,
        "pick": [
         "p",
@@ -6889,6 +6871,24 @@
         2,
         "4/1"
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 8,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
+       ],
+       "flex": true
       }
      ]
     },
@@ -6945,6 +6945,22 @@
        ]
       },
       {
+       "id": 36,
+       "pick": [
+        "p",
+        3,
+        "7/2"
+       ]
+      },
+      {
+       "id": 31,
+       "pick": [
+        "p",
+        3,
+        "7/2"
+       ]
+      },
+      {
        "id": 38,
        "pick": [
         "a",
@@ -6961,22 +6977,6 @@
         "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
        ],
        "flex": true
-      },
-      {
-       "id": 36,
-       "pick": [
-        "p",
-        3,
-        "7/2"
-       ]
-      },
-      {
-       "id": 31,
-       "pick": [
-        "p",
-        3,
-        "7/2"
-       ]
       }
      ]
     },
@@ -7033,6 +7033,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "p",
+        5,
+        "7/8"
+       ]
+      },
+      {
+       "id": 45,
+       "pick": [
+        "p",
+        5,
+        "8/6"
+       ]
+      },
+      {
        "id": 38,
        "pick": [
         "a",
@@ -7049,22 +7065,6 @@
         "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "p",
-        5,
-        "7/8"
-       ]
-      },
-      {
-       "id": 45,
-       "pick": [
-        "p",
-        5,
-        "8/6"
-       ]
       }
      ]
     },
@@ -7121,6 +7121,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "p",
+        5,
+        "7/8"
+       ]
+      },
+      {
+       "id": 45,
+       "pick": [
+        "p",
+        5,
+        "8/6"
+       ]
+      },
+      {
        "id": 38,
        "pick": [
         "a",
@@ -7137,22 +7153,6 @@
         "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "p",
-        5,
-        "7/8"
-       ]
-      },
-      {
-       "id": 45,
-       "pick": [
-        "p",
-        5,
-        "8/6"
-       ]
       }
      ]
     }
@@ -7315,24 +7315,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -7347,6 +7329,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -7590,15 +7590,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        2,
-        "First strike"
-       ],
-       "flex": true
-      },
-      {
        "id": 4,
        "pick": [
         "a",
@@ -7621,6 +7612,15 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
       }
      ]
     },
@@ -7952,6 +7952,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -7968,22 +7984,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -8068,8 +8068,8 @@
        "id": 4,
        "pick": [
         "a",
-        3,
-        "Shadow"
+        2,
+        "Exalted, exalted"
        ],
        "flex": true
       }
@@ -8184,24 +8184,6 @@
        ]
       },
       {
-       "id": 3,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
-       "id": 34,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
        "id": 8,
        "pick": [
         "a",
@@ -8248,6 +8230,24 @@
         4,
         "Whenever this creature deals combat damage to a player, draw that many cards."
        ]
+      },
+      {
+       "id": 3,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       }
      ]
     }
@@ -8314,15 +8314,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "a",
@@ -8345,6 +8336,15 @@
         2,
         "Deathtouch"
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -8772,24 +8772,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
-       "id": 9,
-       "pick": [
-        "a",
-        3,
-        "Double strike"
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "a",
@@ -8804,6 +8786,24 @@
         2,
         "{T}: Draw a card, then discard a card."
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
+      },
+      {
+       "id": 9,
+       "pick": [
+        "a",
+        2,
+        "Bushido 2"
+       ],
+       "flex": true
       }
      ]
     },
@@ -9135,24 +9135,6 @@
        ]
       },
       {
-       "id": 25,
-       "pick": [
-        "a",
-        4,
-        "When this permanent dies, destroy target nonland permanent."
-       ],
-       "flex": true
-      },
-      {
-       "id": 46,
-       "pick": [
-        "a",
-        2,
-        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 28,
        "pick": [
         "a",
@@ -9175,6 +9157,24 @@
         2,
         "{T}: Add {C}{C}. Spend this mana only to cast noncreature spells."
        ]
+      },
+      {
+       "id": 25,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 46,
+       "pick": [
+        "a",
+        2,
+        "Exile this permanent: You may cast target nonland card from your graveyard this turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -9418,6 +9418,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -9434,22 +9450,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -9878,24 +9878,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        4,
-        "Indestructible"
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -9910,6 +9892,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -10249,15 +10249,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        4,
-        "Whenever this creature deals combat damage to a player, draw that many cards."
-       ],
-       "flex": true
-      },
-      {
        "id": 4,
        "pick": [
         "a",
@@ -10280,6 +10271,15 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
       }
      ]
     },
@@ -10439,6 +10439,14 @@
        ]
       },
       {
+       "id": 35,
+       "pick": [
+        "a",
+        5,
+        "When this permanent leaves the battlefield, create five 1/1 white Clown Robot artifact creature tokens."
+       ]
+      },
+      {
        "id": 3,
        "pick": [
         "p",
@@ -10446,14 +10454,6 @@
         "10/10"
        ],
        "flex": true
-      },
-      {
-       "id": 35,
-       "pick": [
-        "a",
-        5,
-        "When this permanent leaves the battlefield, create five 1/1 white Clown Robot artifact creature tokens."
-       ]
       }
      ]
     }
@@ -10616,15 +10616,6 @@
        ]
       },
       {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 19,
        "pick": [
         "a",
@@ -10647,6 +10638,15 @@
         2,
         "Deathtouch"
        ]
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -10889,6 +10889,22 @@
        ]
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
+       ]
+      },
+      {
+       "id": 30,
+       "pick": [
+        "a",
+        2,
+        "{T}: Draw a card, then discard a card."
+       ]
+      },
+      {
        "id": 26,
        "pick": [
         "a",
@@ -10905,22 +10921,6 @@
         "Bushido 2"
        ],
        "flex": true
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
-       ]
-      },
-      {
-       "id": 30,
-       "pick": [
-        "a",
-        2,
-        "{T}: Draw a card, then discard a card."
-       ]
       }
      ]
     },
@@ -11253,24 +11253,6 @@
        ]
       },
       {
-       "id": 6,
-       "pick": [
-        "a",
-        2,
-        "First strike"
-       ],
-       "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "a",
-        2,
-        "Whenever this creature attacks, bolster 1."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "a",
@@ -11285,6 +11267,24 @@
         3,
         "Whenever this permanent leaves the battlefield, you may destroy target artifact or enchantment."
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "p",
+        3,
+        "6/2"
+       ],
+       "flex": true
+      },
+      {
+       "id": 13,
+       "pick": [
+        "a",
+        2,
+        "Whenever this creature attacks, bolster 1."
+       ],
+       "flex": true
       }
      ]
     },
@@ -11359,9 +11359,9 @@
       {
        "id": 35,
        "pick": [
-        "p",
-        4,
-        "6/5"
+        "a",
+        5,
+        "When this permanent leaves the battlefield, create five 1/1 white Clown Robot artifact creature tokens."
        ],
        "flex": true
       },
@@ -11593,24 +11593,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "n",
@@ -11649,6 +11631,24 @@
         0,
         "Robot"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -11681,24 +11681,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "n",
@@ -11737,6 +11719,24 @@
         0,
         "Robot"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -11769,24 +11769,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 5,
        "pick": [
         "n",
@@ -11825,6 +11807,24 @@
         0,
         "Robot"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -11855,24 +11855,6 @@
         0,
         "Loxodon"
        ]
-      },
-      {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
       },
       {
        "id": 34,
@@ -11913,6 +11895,24 @@
         0,
         "Spooky"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -11955,24 +11955,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12011,6 +11993,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12043,24 +12043,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12099,6 +12081,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12131,24 +12131,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12187,6 +12169,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12219,24 +12219,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12275,6 +12257,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -12317,24 +12317,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12373,6 +12355,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12405,24 +12405,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12461,6 +12443,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12493,24 +12493,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12549,6 +12531,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12581,24 +12581,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12637,6 +12619,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -12679,24 +12679,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12735,6 +12717,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12767,24 +12767,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12823,6 +12805,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12855,24 +12855,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12911,6 +12893,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -12943,24 +12943,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -12999,6 +12981,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -13041,24 +13041,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13097,6 +13079,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13129,24 +13129,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13185,6 +13167,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13217,24 +13217,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13273,6 +13255,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13305,24 +13305,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13361,6 +13343,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -13403,24 +13403,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        2,
-        "{1}: Target creature gains all creature types until end of turn."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13459,6 +13441,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        2,
+        "{1}: Target creature gains all creature types until end of turn."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13491,24 +13491,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13547,6 +13529,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13579,24 +13579,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13635,6 +13617,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     },
@@ -13667,24 +13667,6 @@
        ]
       },
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
-       "id": 26,
-       "pick": [
-        "a",
-        3,
-        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
-       ],
-       "flex": true
-      },
-      {
        "id": 45,
        "pick": [
         "n",
@@ -13723,6 +13705,24 @@
         0,
         "Narrow-Minded"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 26,
+       "pick": [
+        "a",
+        3,
+        "Magecraft \u2014 Whenever you cast or copy an instant or sorcery spell, draw a card."
+       ],
+       "flex": true
       }
      ]
     }
@@ -13797,6 +13797,14 @@
        ]
       },
       {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
+       ]
+      },
+      {
        "id": 19,
        "pick": [
         "a",
@@ -13813,14 +13821,6 @@
         "First strike"
        ],
        "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
       }
      ]
     },
@@ -13885,6 +13885,14 @@
        ]
       },
       {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
+       ]
+      },
+      {
        "id": 19,
        "pick": [
         "a",
@@ -13901,14 +13909,6 @@
         "Whenever this creature deals combat damage to a player, draw that many cards."
        ],
        "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
       }
      ]
     },
@@ -13973,6 +13973,14 @@
        ]
       },
       {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
+       ]
+      },
+      {
        "id": 19,
        "pick": [
         "a",
@@ -13989,14 +13997,6 @@
         "Whenever this creature deals combat damage to a player, draw that many cards."
        ],
        "flex": true
-      },
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
       }
      ]
     },
@@ -14053,15 +14053,6 @@
        ]
       },
       {
-       "id": 34,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
-      },
-      {
        "id": 8,
        "pick": [
         "n",
@@ -14076,6 +14067,15 @@
         0,
         "Burrito"
        ]
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       },
       {
        "id": 19,
@@ -14103,15 +14103,6 @@
      "ev": 1.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -14134,6 +14125,55 @@
         0,
         "Illusion"
        ]
+      },
+      {
+       "id": 6,
+       "pick": [
+        "n",
+        0,
+        "Magician"
+       ]
+      },
+      {
+       "id": 13,
+       "pick": [
+        "n",
+        0,
+        "Unsanctioned"
+       ]
+      },
+      {
+       "id": 45,
+       "pick": [
+        "n",
+        0,
+        "Pea-Brained"
+       ]
+      },
+      {
+       "id": 14,
+       "pick": [
+        "n",
+        0,
+        "Deep-Fried"
+       ]
+      },
+      {
+       "id": 4,
+       "pick": [
+        "n",
+        0,
+        "Cannonball"
+       ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
       },
       {
        "id": 19,
@@ -14143,46 +14183,6 @@
         "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
        ],
        "flex": true
-      },
-      {
-       "id": 6,
-       "pick": [
-        "n",
-        0,
-        "Magician"
-       ]
-      },
-      {
-       "id": 13,
-       "pick": [
-        "n",
-        0,
-        "Unsanctioned"
-       ]
-      },
-      {
-       "id": 45,
-       "pick": [
-        "n",
-        0,
-        "Pea-Brained"
-       ]
-      },
-      {
-       "id": 14,
-       "pick": [
-        "n",
-        0,
-        "Deep-Fried"
-       ]
-      },
-      {
-       "id": 4,
-       "pick": [
-        "n",
-        0,
-        "Cannonball"
-       ]
       }
      ]
     },
@@ -14191,15 +14191,6 @@
      "ev": 1.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -14222,15 +14213,6 @@
         0,
         "Illusion"
        ]
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
       },
       {
        "id": 6,
@@ -14271,6 +14253,24 @@
         0,
         "Cannonball"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
+       ],
+       "flex": true
       }
      ]
     },
@@ -14279,15 +14279,6 @@
      "ev": 1.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -14310,15 +14301,6 @@
         0,
         "Illusion"
        ]
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
       },
       {
        "id": 6,
@@ -14359,13 +14341,7 @@
         0,
         "Cannonball"
        ]
-      }
-     ]
-    },
-    "6": {
-     "budget": 6,
-     "ev": 1.0,
-     "picks": [
+      },
       {
        "id": 38,
        "pick": [
@@ -14375,6 +14351,21 @@
        ],
        "flex": true
       },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "6": {
+     "budget": 6,
+     "ev": 1.0,
+     "picks": [
       {
        "id": 26,
        "pick": [
@@ -14390,15 +14381,6 @@
         0,
         "Brushwagg"
        ]
-      },
-      {
-       "id": 34,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
       },
       {
        "id": 8,
@@ -14447,6 +14429,24 @@
         0,
         "Pea-Brained"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 34,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       }
      ]
     }
@@ -15213,15 +15213,6 @@
      "ev": 11.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -15244,6 +15235,55 @@
         0,
         "Slimy"
        ]
+      },
+      {
+       "id": 15,
+       "pick": [
+        "n",
+        0,
+        "Storm"
+       ]
+      },
+      {
+       "id": 37,
+       "pick": [
+        "n",
+        0,
+        "Squishy"
+       ]
+      },
+      {
+       "id": 10,
+       "pick": [
+        "n",
+        0,
+        "Spooky"
+       ]
+      },
+      {
+       "id": 34,
+       "pick": [
+        "n",
+        0,
+        "Sassy"
+       ]
+      },
+      {
+       "id": 36,
+       "pick": [
+        "n",
+        0,
+        "Serpent"
+       ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
       },
       {
        "id": 19,
@@ -15253,46 +15293,6 @@
         "Whenever this creature deals combat damage to a player, exile target creature you control, then return it to the battlefield under its owner's control."
        ],
        "flex": true
-      },
-      {
-       "id": 15,
-       "pick": [
-        "n",
-        0,
-        "Storm"
-       ]
-      },
-      {
-       "id": 37,
-       "pick": [
-        "n",
-        0,
-        "Squishy"
-       ]
-      },
-      {
-       "id": 10,
-       "pick": [
-        "n",
-        0,
-        "Spooky"
-       ]
-      },
-      {
-       "id": 34,
-       "pick": [
-        "n",
-        0,
-        "Sassy"
-       ]
-      },
-      {
-       "id": 36,
-       "pick": [
-        "n",
-        0,
-        "Serpent"
-       ]
       }
      ]
     },
@@ -15301,15 +15301,6 @@
      "ev": 11.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -15332,15 +15323,6 @@
         0,
         "Slimy"
        ]
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
       },
       {
        "id": 15,
@@ -15381,6 +15363,24 @@
         0,
         "Serpent"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
+       ],
+       "flex": true
       }
      ]
     },
@@ -15389,15 +15389,6 @@
      "ev": 11.0,
      "picks": [
       {
-       "id": 38,
-       "pick": [
-        "a",
-        2,
-        "{T}: Add one mana of any color."
-       ],
-       "flex": true
-      },
-      {
        "id": 26,
        "pick": [
         "n",
@@ -15420,15 +15411,6 @@
         0,
         "Slimy"
        ]
-      },
-      {
-       "id": 19,
-       "pick": [
-        "a",
-        3,
-        "{T}: Untap another target permanent."
-       ],
-       "flex": true
       },
       {
        "id": 15,
@@ -15469,13 +15451,7 @@
         0,
         "Serpent"
        ]
-      }
-     ]
-    },
-    "6": {
-     "budget": 6,
-     "ev": 11.0,
-     "picks": [
+      },
       {
        "id": 38,
        "pick": [
@@ -15486,21 +15462,27 @@
        "flex": true
       },
       {
+       "id": 19,
+       "pick": [
+        "a",
+        3,
+        "{T}: Untap another target permanent."
+       ],
+       "flex": true
+      }
+     ]
+    },
+    "6": {
+     "budget": 6,
+     "ev": 11.0,
+     "picks": [
+      {
        "id": 26,
        "pick": [
         "n",
         0,
         "Snazzy"
        ]
-      },
-      {
-       "id": 3,
-       "pick": [
-        "p",
-        6,
-        "10/10"
-       ],
-       "flex": true
       },
       {
        "id": 34,
@@ -15557,6 +15539,24 @@
         0,
         "Squishy"
        ]
+      },
+      {
+       "id": 38,
+       "pick": [
+        "a",
+        2,
+        "{T}: Add one mana of any color."
+       ],
+       "flex": true
+      },
+      {
+       "id": 3,
+       "pick": [
+        "p",
+        6,
+        "10/10"
+       ],
+       "flex": true
       }
      ]
     }

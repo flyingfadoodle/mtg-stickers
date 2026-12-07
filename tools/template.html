@@ -124,7 +124,7 @@ const ROLE_TAG = {placer:'Places stickers', name:'Name-sticker card', art:'Art-s
 let st = {bank:'2', role:'all', legal:false, q:'', q2:'', sort:'popular'};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
-const img = (name, v='small') => `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${v}`;
+const img = (name, v='normal') => `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${v}`;
 const simg = (id, v='normal') => `https://api.scryfall.com/cards/sunf/${id}?format=image&version=${v}`;
 const sfl = name => `https://scryfall.com/search?q=${encodeURIComponent('!"'+name+'"')}`;
 
