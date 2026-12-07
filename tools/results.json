@@ -1691,6 +1691,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -2840,6 +2841,7 @@
    "grant": 3,
    "guide": "",
    "unit": "",
+   "metric": "ptsum",
    "banks": {
     "0": {
      "budget": 3,
@@ -3980,6 +3982,7 @@
    "grant": 7,
    "guide": "",
    "unit": "",
+   "metric": "animate",
    "banks": {
     "0": {
      "budget": 6,
@@ -5112,6 +5115,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -6252,6 +6256,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -7401,6 +7406,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -8550,6 +8556,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -9690,6 +9697,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -10832,6 +10840,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -11979,6 +11988,7 @@
    "grant": 4,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 4,
@@ -13122,6 +13132,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -14264,6 +14275,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -15406,6 +15418,7 @@
    "grant": 3,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -16548,6 +16561,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -17697,6 +17711,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "ptonly",
    "banks": {
     "0": {
      "budget": 2,
@@ -18837,6 +18852,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -19986,6 +20002,7 @@
    "grant": 3,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -21126,6 +21143,7 @@
    "grant": 0,
    "guide": "Doubles: exalted x2 (Cannonball), Magecraft (Homunculus), 2 damage per ETB (Geek Lotus), drain (Flamingo); taps twice and is never summoning sick: mana (Squirrel, Pants, Dinosaur), untap (Acrobat Toast); sac/exile outlets (Elephant Meteor, Flamingo); hexproof (Trapeze Elf).",
    "unit": "",
+   "metric": "pin",
    "banks": {
     "0": {
      "budget": 2,
@@ -22269,6 +22287,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -23409,6 +23428,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -24558,6 +24578,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -25707,6 +25728,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -26849,6 +26871,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -27998,6 +28021,7 @@
    "grant": 1,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 1,
@@ -29143,6 +29167,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -30290,6 +30315,7 @@
    "grant": 0,
    "guide": "Twelve counter-relevant sheets: Brushwagg (persist), Elephant Meteor (proliferate), Dead Squirrel (infect), Juggler (bolster), Coward Parade (mentor), Bamboozle (tickets, undying), Seltzer (monstrosity), Tourist Laser (outlast, 7 tickets), Elder Kitty, Ogre Bupkis, Angel Flame (heroic), Lightning Mage (landfall).",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 0,
@@ -31436,6 +31462,7 @@
    "grant": 2,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -32578,6 +32605,7 @@
    "grant": 3,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 3,
@@ -33720,6 +33748,7 @@
    "grant": 0,
    "guide": "Guide pick: the ten sheets with a 2+ o sticker (Contortionist, Loxodon, Notorious have three).",
    "unit": "o's across your three best name stickers",
+   "metric": "o",
    "banks": {
     "0": {
      "budget": 0,
@@ -34852,6 +34881,7 @@
    "grant": 0,
    "guide": "",
    "unit": "unique vowels on your best name sticker",
+   "metric": "vowels",
    "banks": {
     "0": {
      "budget": 0,
@@ -35992,6 +36022,7 @@
    "grant": 0,
    "guide": "The standout sticker card for Commander: with the nine 4+ vowel sheets it always nets mana. Delusionary has all six vowels for six red. Pairs with Cloudstone Curio-style bounce loops.",
    "unit": "unique vowels on your best name sticker",
+   "metric": "vowels",
    "banks": {
     "0": {
      "budget": 0,
@@ -37132,6 +37163,7 @@
    "grant": 0,
    "guide": "",
    "unit": "unique vowels on your best name sticker",
+   "metric": "vowels",
    "banks": {
     "0": {
      "budget": 0,
@@ -38272,6 +38304,7 @@
    "grant": 0,
    "guide": "",
    "unit": "unique vowels on your best name sticker",
+   "metric": "vowels",
    "banks": {
     "0": {
      "budget": 0,
@@ -39412,6 +39445,7 @@
    "grant": 0,
    "guide": "",
    "unit": "unique vowels on your best name sticker",
+   "metric": "vowels",
    "banks": {
     "0": {
      "budget": 0,
@@ -40552,6 +40586,7 @@
    "grant": 0,
    "guide": "Only four sheets have a word with 2+ u's: Homunculus, Fungus, Unassuming, Unglued.",
    "unit": "u's across your three best name stickers",
+   "metric": "u",
    "banks": {
     "0": {
      "budget": 0,
@@ -41684,6 +41719,7 @@
    "grant": 0,
    "guide": "",
    "unit": "chance a sticker has 8+ letters",
+   "metric": "len8",
    "banks": {
     "0": {
      "budget": 0,
@@ -42824,6 +42860,7 @@
    "grant": 0,
    "guide": "",
    "unit": "chance a sticker has 7 or fewer letters",
+   "metric": "len7",
    "banks": {
     "0": {
      "budget": 0,
@@ -43996,6 +44033,7 @@
    "grant": 0,
    "guide": "Ten sheets have a C sticker, so a C-heavy set guarantees +2/+2.",
    "unit": "matching first letters (2 = +2/+2 guaranteed)",
+   "metric": "rocket",
    "banks": {
     "0": {
      "budget": 0,
@@ -44356,6 +44394,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "initial",
    "banks": {
     "0": {
      "budget": 0,
@@ -45496,6 +45535,7 @@
    "grant": 0,
    "guide": "",
    "unit": "words on your best name sticker",
+   "metric": "words",
    "banks": {
     "0": {
      "budget": 0,
@@ -46664,6 +46704,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "any",
    "banks": {
     "0": {
      "budget": 0,
@@ -47836,6 +47877,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "any",
    "banks": {
     "0": {
      "budget": 0,
@@ -49008,6 +49050,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "any",
    "banks": {
     "0": {
      "budget": 0,
@@ -50180,6 +50223,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "any",
    "banks": {
     "0": {
      "budget": 0,
@@ -51352,6 +51396,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -52484,6 +52529,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -53616,6 +53662,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -54748,6 +54795,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -55880,6 +55928,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -57012,6 +57061,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -58144,6 +58194,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -59276,6 +59327,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -60408,6 +60460,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -61540,6 +61593,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -62672,6 +62726,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -63804,6 +63859,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -64936,6 +64992,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -66068,6 +66125,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -67200,6 +67258,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -68332,6 +68391,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -69464,6 +69524,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -70596,6 +70657,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,
@@ -71728,6 +71790,7 @@
    "grant": 0,
    "guide": "",
    "unit": "",
+   "metric": "",
    "banks": {
     "0": {
      "budget": 2,

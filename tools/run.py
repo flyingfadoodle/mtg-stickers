@@ -275,6 +275,13 @@ for c in C:
                      count_u: "u's across your three best name stickers", len8: 'chance a sticker has 8+ letters', len7: 'chance a sticker has 7 or fewer letters',
                      words: 'words on your best name sticker'}.get(fn, '') if fn else ''
     if c['prof'].get('special') == 'rocket': entry['unit'] = 'matching first letters (2 = +2/+2 guaranteed)'
+    entry['metric'] = {vowels: 'vowels', count_o: 'o', count_u: 'u', len8: 'len8', len7: 'len7', words: 'words', initial: 'initial'}.get(fn, 'any' if fn else '') if fn else ''
+    sp_ = c['prof'].get('special')
+    if sp_ == 'rocket': entry['metric'] = 'rocket'
+    elif sp_ == 'animate': entry['metric'] = 'animate'
+    elif c['name'].startswith('Ambassador'): entry['metric'] = 'ptsum'
+    elif c['name'] == 'Lineprancers': entry['metric'] = 'ptonly'
+    elif sp_ == 'pin': entry['metric'] = 'pin'
     
     entry['banks'] = {}
     for bank in BANKS:

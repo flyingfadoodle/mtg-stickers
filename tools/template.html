@@ -131,6 +131,13 @@ p.sub{color:var(--muted);margin:0 0 12px;max-width:820px}
 .stk .cost{font:700 12px/1.6 ui-monospace,monospace;color:var(--tk);min-width:40px;white-space:nowrap}
 .stk .mark{margin-left:auto;font-size:12px;font-weight:700;color:var(--star);white-space:nowrap}
 .hint{color:var(--muted);font-size:13.5px;margin:10px 0 0}
+.rel{display:inline-block;font-size:11.5px;font-weight:700;line-height:1.2;padding:2px 7px;border-radius:999px;margin:3px 4px 0 0;background:var(--bg);border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.rel.good{background:var(--name-soft);border-color:transparent;color:var(--name)}
+.rel.bad{background:transparent;border-style:dashed}
+.rel.warn{color:var(--accent);border-color:var(--accent);background:transparent}
+.stk.dim{opacity:.45}
+.stk .body{display:flex;flex-direction:column;gap:1px}
+.relrow{display:flex;flex-wrap:wrap}
 /* sheets tab */
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:10px 0}
 .controls input[type=search]{flex:1 1 240px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit}
@@ -266,6 +273,47 @@ const KLAB = {a:'ABILITY', p:'P/T', n:'NAME'};
 const chip = (kind, cost) => `<span class="k ${kind}">${KLAB[kind]}${cost? ' · '+cost+' TK':''}</span>`;
 function pickHTML(p){ if(!p) return ''; const [k,c,t] = p; return chip(k,c) + esc(t); }
 
+// ---- relevance tags: why a sticker matters for the chosen card ----
+const letters = s => s.toLowerCase().replace(/[^a-z]/g,'');
+const NAME_METRICS = ['vowels','o','u','len8','len7','words','initial','rocket','any'];
+const COMMON_INITIALS = 'SCTGBDAM';
+function relTag(card, sheetId, ref){
+  const s = sticker => sticker;
+  const st0 = stickerOf(sheetId, ref), kind = ref[0];
+  const m = card ? card.metric : '';
+  const budget = card ? card.banks[st.bank].budget : null;
+  const tags = []; let relevant = true;
+  const tag = (txt, cls='') => tags.push(`<span class="rel ${cls}">${esc(txt)}</span>`);
+  if(kind === 'n'){
+    const w = st0.text, L = letters(w);
+    if(m === 'vowels'){ const v = [...new Set(L.split('').filter(ch => 'aeiouy'.includes(ch)))]; tag(`${v.length} vowel${v.length===1?'':'s'}: ${v.join(' ').toUpperCase()}`, v.length>=4?'good':v.length<=2?'bad':''); }
+    else if(m === 'o'){ const n = (L.match(/o/g)||[]).length; tag(`${n} o${n===1?'':'’s'}`, n>=2?'good':n===0?'bad':''); }
+    else if(m === 'u'){ const n = (L.match(/u/g)||[]).length; tag(`${n} u${n===1?'':'’s'}`, n>=2?'good':n===0?'bad':''); }
+    else if(m === 'len8'){ tag(`${L.length} letters ${L.length>=8?'✓ 8+':'✗ needs 8+'}`, L.length>=8?'good':'bad'); }
+    else if(m === 'len7'){ tag(`${L.length} letters ${L.length<=7?'✓ 7 or fewer':'✗ too long'}`, L.length<=7?'good':'bad'); }
+    else if(m === 'words'){ const n = w.split(' ').length; tag(`${n} word${n>1?'s':''}`, n>1?'good':''); }
+    else if(m === 'initial'){ const c0 = w[0].toUpperCase(); tag(`starts with ${c0}${COMMON_INITIALS.includes(c0)?' (common)':''}`, COMMON_INITIALS.includes(c0)?'good':''); }
+    else if(m === 'rocket'){ const c0 = w[0].toUpperCase(); tag(`starts with ${c0}`, c0==='C'?'good':''); }
+    else if(m === 'any'){ tag('any name works ✓', 'good'); }
+    else if(card){ relevant = false; tag('no game effect for this card'); }
+    return {html: tags.join(''), relevant};
+  }
+  // ability / P/T stickers
+  if(card && NAME_METRICS.includes(m)){ return {html:'<span class="rel bad">not used by this card</span>', relevant:false}; }
+  if(kind === 'a' && m === 'ptonly'){ return {html:'<span class="rel bad">this card only places P/T stickers</span>', relevant:false}; }
+  if(kind === 'p' && m === 'pin'){ return {html:'<span class="rel bad">Pin Collection only takes ability stickers</span>', relevant:false}; }
+  if(kind === 'a'){ const sc = S[sheetId].abilities[+ref.slice(1)].score; tag(`Commander score ${sc}/10`, sc>=6?'good':sc<=2?'bad':''); }
+  if(kind === 'p'){ const p = S[sheetId].pts[+ref.slice(1)];
+    if(m === 'ptsum') tag(`adds ${p.p}/${p.t} to Ambassador`, p.p+p.t>=14?'good':'');
+    else if(m === 'animate') tag(`object becomes ${p.p}/${p.t}`, p.p>=8?'good':'');
+    else { const up = p.p - 3; tag(up>0 ? `+${up} power vs a 3/3` : 'small body', up>=4?'good':up<=0?'bad':''); } }
+  if(card && budget != null && st0.cost){
+    if(m === 'pin') tag(st0.cost <= budget ? `free with X=${budget}` : `needs X=${st0.cost}`, st0.cost <= budget ? '' : 'warn');
+    else if(st0.cost > budget){ tag(`needs ${st0.cost} TK, you have ${budget}`, 'warn'); relevant = false; }
+  }
+  return {html: tags.join(''), relevant};
+}
+
 function seg(el, opts, key, render){
   el.innerHTML = Object.entries(opts).map(([v,l]) => `<button data-v="${v}" class="${st[key]==v?'on':''}">${l}</button>`).join('');
   el.onclick = e => { const b = e.target.closest('button'); if(!b) return; st[key] = b.dataset.v; seg(el, opts, key, render); render(); };
@@ -395,7 +443,7 @@ function renderCards(){
       <img loading="lazy" src="${simg(p.id)}" alt="${esc(S[p.id].name)} sticker sheet">
       <div class="sname">${esc(S[p.id].name)}</div>
       ${p.flex?'<span class="spare-badge">Spare slot</span>':''}
-      <div class="place"><span class="lab">${p.flex?'Good all-round sticker':'Place this'}</span>${pickHTML(p.pick)}</div></div>`).join('')}</div>
+      <div class="place"><span class="lab">${p.flex?'Good all-round sticker':'Place this'}</span>${pickHTML(p.pick)}${!p.flex && b.all && b.all[p.id] && b.all[p.id][0] ? `<div class="relrow">${relTag(c, p.id, b.all[p.id][0]).html}</div>` : ''}</div></div>`).join('')}</div>
     ${spare>=10 ? `<p class="note"><b>Any sheet works for ${esc(c.name)}.</b> Every sheet has what it needs. These 10 are strong all-purpose sheets for your other sticker cards.</p>`
       : spare ? `<p class="note"><b>Spare slots:</b> ${esc(c.name)} only uses the best of your 3 drawn sheets, so your ${spare===1?'lowest-ranked sheet never decides anything':spare+' lowest-ranked sheets never decide anything'} for it. Those slots hold strong all-purpose sheets for your other sticker cards. Swap in anything you like.</p>` : ''}
     <div class="cta"><p><b>Next:</b> bring these 10 and see what a random draw gives you.</p>
@@ -423,7 +471,7 @@ function bestInHand(){
   const opts = hand.map(id => ({id, ref: all[id]?.[0], v: all[id]?.[1]})).filter(o => o.ref && o.v!=null).sort((a,b)=>b.v-a.v);
   return opts.length ? opts : null;
 }
-const stk = (key, sticker, mark, cls) => `<button class="stk ${cls||''} ${used.has(key)?'used':''}" data-stk="${key}"><span class="cost">${sticker.cost? sticker.cost+' TK':'free'}</span><span>${chip(sticker.kind,0)}${esc(sticker.text)}</span>${mark?`<span class="mark">${mark}</span>`:''}</button>`;
+const stk = (key, sticker, mark, cls, rel) => `<button class="stk ${cls||''} ${rel && !rel.relevant && !mark ? 'dim':''} ${used.has(key)?'used':''}" data-stk="${key}"><span class="cost">${sticker.cost? sticker.cost+' TK':'free'}</span><span class="body"><span>${chip(sticker.kind,0)}${esc(sticker.text)}</span>${rel && rel.html ? `<span class="relrow">${rel.html}</span>`:''}</span>${mark?`<span class="mark">${mark}</span>`:''}</button>`;
 function renderDraw(){
   const sel = document.getElementById('playsel');
   sel.innerHTML = '<option value="">— no card chosen —</option>' + DATA.cards.slice().sort((a,b)=>plain(a.name).localeCompare(plain(b.name)))
@@ -449,7 +497,7 @@ function renderDraw(){
       : top ? (() => { const s = stickerOf(top.id, top.ref); return `<div class="best"><span class="big">★</span><div><b>Best play for ${esc(cur.name)}:</b> place ${chip(s.kind, s.cost)}<b>${esc(s.text)}</b> from <b>${esc(S[top.id].name)}</b>.${cur.role!=='name' ? ` <span style="color:var(--muted)">Assumes ${st.bank} spare tickets, plus what the card gives you. Change this on the card's page.</span>` : ''}${cur.role==='art'||cur.role==='payoff' ? ' (This card doesn\'t care which sticker. This is the strongest all-round pick.)' : ''}</div></div>`; })()
       : `<div class="best"><span class="big">★</span><div>${cur.unit && cur.unit.startsWith('matching') ? 'Put two name stickers that start with the same letter on Rocketship.' : 'None of these stickers is affordable for this card with your spare tickets. Place a free name sticker instead.'}</div></div>`;
     hEl.innerHTML = banner + `<div class="handrow">${hand.map(id => { const s = S[id];
-      const row = (ref, sticker) => { const key = `${id}${ref}`; return stk(key, sticker, key===topKey?'★ Best':goodKeys.has(key)?'Best on this sheet':'', key===topKey?'star':goodKeys.has(key)?'ok':''); };
+      const row = (ref, sticker) => { const key = `${id}${ref}`; return stk(key, sticker, key===topKey?'★ Best':goodKeys.has(key)?'Best on this sheet':'', key===topKey?'star':goodKeys.has(key)?'ok':'', cur ? relTag(cur, id, ref) : null); };
       return `<div class="hcard">
         <img src="${simg(id)}" alt="${esc(s.name)} sticker sheet" data-sheet="${id}">
         <h4>${esc(s.name)}</h4>
@@ -469,8 +517,11 @@ function renderDraw(){
     const on = deck.has(s.id);
     const lines = s.abilities.map(a => `${a.cost} TK ${a.text}`).concat(s.pts.map(p => `${p.cost} TK ${p.p}/${p.t}`));
     const hit = pq ? lines.find(l => pq.split(/\s+/).some(w => l.toLowerCase().includes(w))) : null;
-    const line = hit || lines[0];
-    return `<button class="pk ${on?'on':''}" data-pick="${s.id}"><span class="box">${on?'✓':''}</span><span><b>${esc(s.name)}</b>${recIds.has(s.id)?'<span class="rec">★</span>':''}<div class="t">#${s.id} · ${esc(line.length>70?line.slice(0,68)+'…':line)}</div></span></button>`;
+    let line = hit || lines[0], extra = '';
+    const allm = cur && cur.banks[st.bank].all;
+    if(!hit && allm && allm[s.id] && allm[s.id][0]){ const ref = allm[s.id][0], sk = stickerOf(s.id, ref);
+      line = `For ${cur.name}: ${sk.cost ? sk.cost+' TK ' : ''}${sk.text}`; extra = relTag(cur, s.id, ref).html; }
+    return `<button class="pk ${on?'on':''}" data-pick="${s.id}"><span class="box">${on?'✓':''}</span><span><b>${esc(s.name)}</b>${recIds.has(s.id)?'<span class="rec">★</span>':''}<div class="t">#${s.id} · ${esc(line.length>80?line.slice(0,78)+'…':line)}</div>${extra?`<div class="relrow">${extra}</div>`:''}</span></button>`;
   }).join('');
 }
 document.getElementById('tab-draw').addEventListener('click', e => {
