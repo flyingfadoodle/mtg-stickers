@@ -19,7 +19,22 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-header{padding:32px 0 6px}
+.topbar{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:10px;height:54px}
+.iconbtn{border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:10px;padding:7px 12px;font:inherit;font-weight:650;cursor:pointer;white-space:nowrap}
+.iconbtn:hover{border-color:var(--accent)}
+#backbtn[hidden]{display:none}
+.brand{border:0;background:none;color:var(--ink);font:800 17px ui-serif,Georgia,serif;cursor:pointer;padding:0;white-space:nowrap}
+.crumb{color:var(--muted);font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.menuwrap{position:relative}
+.menu{position:absolute;right:0;top:calc(100% + 6px);width:290px;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.22);padding:6px}
+.menu button{display:block;width:100%;text-align:left;border:0;background:none;color:var(--ink);font:inherit;padding:8px 10px;border-radius:8px;cursor:pointer}
+.menu button:hover,.menu button.cur{background:var(--accent-soft)}
+.menu button[hidden]{display:none}
+.menu small{display:block;color:var(--muted);font-size:12.5px}
+.menu hr{border:0;border-top:1px solid var(--line);margin:4px 6px}
+@media (max-width:560px){.brand{display:none}}
+header{padding:28px 0 6px}
 h1{font:800 clamp(28px,4vw,40px)/1.05 ui-serif,Georgia,serif;margin:0 0 8px;letter-spacing:-.01em}
 h1 span{color:var(--accent)}
 .lede{color:var(--muted);max-width:780px;margin:0}
@@ -142,14 +157,30 @@ footer{color:var(--muted);font-size:13px;padding-bottom:40px}
 </style>
 </head>
 <body>
+<div class="topbar"><div class="wrap bar">
+  <button class="iconbtn" id="backbtn" aria-label="Go back">← Back</button>
+  <button class="brand" id="homebtn">Sticker Sheet Picker</button>
+  <span class="crumb" id="crumb"></span>
+  <div class="menuwrap">
+    <button class="iconbtn" id="menubtn" aria-haspopup="true" aria-expanded="false">☰ Menu</button>
+    <div class="menu" id="menu" hidden role="menu">
+      <button role="menuitem" data-nav="home"><b>Home</b><small>Start over and choose a card</small></button>
+      <button role="menuitem" data-nav="card" id="m-card"><b>1 · Your card</b><small></small></button>
+      <button role="menuitem" data-nav="draw"><b>2–3 · Your 10 sheets + practice draw</b><small>Choose your sticker deck and simulate a game</small></button>
+      <hr>
+      <button role="menuitem" data-nav="sheets"><b>All 48 sheets</b><small>Every sticker and its score</small></button>
+      <button role="menuitem" data-nav="method"><b>How it's scored</b><small>Rules, assumptions and the community guide</small></button>
+    </div>
+  </div>
+</div></div>
 <div class="wrap">
 <header>
   <h1>Which <span>sticker sheets</span> should I bring?</h1>
   <p class="lede">In Commander you bring at least 10 different Unfinity sticker sheets, and 3 are picked at random each game. Those 3 are the only stickers you can use that game. This site picks the 10 that work best for your sticker card.</p>
   <div class="steps" id="steps">
     <button class="step on" data-tab="cards"><span class="n">1</span><span><b>Pick your sticker card</b><small>See the 10 best sheets for it, and which sticker to use from each.</small></span></button>
-    <button class="step" data-tab="draw"><span class="n">2</span><span><b>Bring 10 sheets</b><small>Use the recommended 10, or choose your own.</small></span></button>
-    <button class="step" data-tab="draw" data-go="draw"><span class="n">3</span><span><b>Draw 3 and place a sticker</b><small>Simulate a game. The best sticker is starred.</small></span></button>
+    <button class="step" data-tab="draw"><span class="n">2</span><span><b>Choose your 10 sheets</b><small>This is your sticker deck. Use the recommended 10, or search and pick your own.</small></span></button>
+    <button class="step" data-tab="draw" data-go="draw"><span class="n">3</span><span><b>Practice a game</b><small>Draw 3 random sheets like a real game, and see which sticker to place.</small></span></button>
   </div>
   <nav class="more"><button data-tab="sheets">All 48 sheets</button><button data-tab="method">How it's scored</button></nav>
 </header>
@@ -165,8 +196,8 @@ footer{color:var(--muted);font-size:13px;padding-bottom:40px}
   </section>
 
   <section id="tab-draw" hidden>
-    <h2 class="sec">Bring 10 sheets, then draw 3</h2>
-    <p class="sub">Choose the sheets you're bringing (at least 10), then hit <b>Draw 3</b> to see what a real game hands you. If you've chosen a card, its best sticker in the draw is starred.</p>
+    <h2 class="sec">Your sticker deck, and a practice draw</h2>
+    <p class="sub">Before each real game, 3 of your 10+ sheets are picked at random, and those are the only stickers you get. <b>Draw 3</b> does that here, so you can see what a typical game looks like and which sticker your card should take (starred). Draw again as often as you like. It shows how consistent your 10 are.</p>
     <div class="playing">
       <span class="lbl">Playing</span>
       <select id="playsel"></select>
@@ -177,8 +208,12 @@ footer{color:var(--muted);font-size:13px;padding-bottom:40px}
       <button class="btn primary" id="drawbtn">Draw 3</button>
     </div>
     <div id="hand"></div>
-    <h2 class="sec">Your sheets</h2>
+    <h2 class="sec">Choose your sheets</h2>
     <p class="sub">Tap a sheet to add or remove it. ★ marks a sheet in the recommended 10 for the card you're playing.</p>
+    <div class="controls">
+      <input type="search" id="psearch" placeholder="Search sheets and stickers, e.g. mana, hexproof, 10/10, Squirrel…" autocomplete="off">
+      <div class="seg" id="pfilter"></div>
+    </div>
     <div class="pickgrid" id="pickgrid"></div>
   </section>
 
@@ -209,7 +244,7 @@ const ROLE_HELP = {
   name:'These care about the words on name stickers: letters, vowels, first letters.',
   art:'Art stickers have no rules text, so any sheet works. These get the all-purpose 10.',
   payoff:"These don't place stickers themselves. They get the all-purpose 10 for your other sticker cards."};
-let st = {bank:'2', q2:'', sort:'popular'};
+let st = {bank:'2', q2:'', sort:'popular', pf:'all'};
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const img = (name, v='normal') => `https://api.scryfall.com/cards/named?exact=${encodeURIComponent(name)}&format=image&version=${v}`;
 const simg = (id, v='normal') => `https://api.scryfall.com/cards/sunf/${id}?format=image&version=${v}`;
@@ -236,29 +271,77 @@ function seg(el, opts, key, render){
 
 // ---------- tabs ----------
 function markStep(n){ document.querySelectorAll('.step').forEach((b,i) => b.classList.toggle('on', i+1===n)); }
-function showTab(tab){
-  ['cards','draw','sheets','method'].forEach(t => document.getElementById('tab-'+t).hidden = t!==tab);
-  markStep(tab==='cards' ? 1 : tab==='draw' ? (hand.length ? 3 : 2) : 0);
-  document.querySelectorAll('nav.more button').forEach(b => b.classList.toggle('on', b.dataset.tab===tab));
-  if(tab==='draw') renderDraw();
-  window.scrollTo({top: document.querySelector('main').offsetTop - 10, behavior:'smooth'});
+// Routes: #/cards[/Card Name]  #/draw[/Card Name]  #/sheets  #/method   (legacy: #Card Name)
+let view = 'cards';
+function parseHash(){
+  const h = decodeURIComponent(location.hash.slice(1));
+  if(!h) return {tab:'cards', card:null};
+  if(h.startsWith('/')){ const [, tab, ...rest] = h.split('/'); const card = rest.join('/') || null;
+    return {tab: ['cards','draw','sheets','method'].includes(tab) ? tab : 'cards', card}; }
+  return {tab:'cards', card:h};
 }
+function hashFor(tab, card){ return '#/' + tab + (card && (tab==='cards'||tab==='draw') ? '/' + encodeURIComponent(card) : ''); }
+function go(tab, card = cur ? cur.name : null, {replace=false} = {}){
+  const h = (tab==='cards' && !card) ? location.pathname + location.search : hashFor(tab, card);
+  const depth = (history.state && history.state.depth) || 0;
+  if(replace) history.replaceState({depth}, '', h);
+  else if(h !== location.hash) history.pushState({depth: depth + 1}, '', h);
+  applyRoute(true);
+}
+function applyRoute(scroll){
+  const r = parseHash();
+  const prevCard = cur && cur.name;
+  cur = DATA.cards.find(c => c.name === r.card) || null;
+  view = r.tab;
+  document.getElementById('q').value = cur ? cur.name : '';
+  closeOpts(); closeMenu();
+  ['cards','draw','sheets','method'].forEach(t => document.getElementById('tab-'+t).hidden = t!==view);
+  markStep(view==='cards' ? 1 : view==='draw' ? (hand.length ? 3 : 2) : 0);
+  document.querySelectorAll('nav.more button').forEach(b => b.classList.toggle('on', b.dataset.tab===view));
+  renderCards(); renderDraw();
+  updateBar();
+  if(scroll){
+    const target = view==='cards' && cur ? document.querySelector('#detail .hero') : document.querySelector('main');
+    const y = view==='cards' && !cur ? 0 : target.getBoundingClientRect().top + window.scrollY - 64;
+    window.scrollTo({top: Math.max(0, y), behavior: 'smooth'});
+  }
+}
+function updateBar(){
+  const atHome = view==='cards' && !cur;
+  document.getElementById('backbtn').hidden = atHome;
+  const labels = {cards: cur ? cur.name : 'Choose a card', draw: 'Your 10 + practice draw' + (cur ? ' · ' + cur.name : ''), sheets: 'All 48 sheets', method: "How it's scored"};
+  document.getElementById('crumb').textContent = '› ' + labels[view];
+  const mc = document.getElementById('m-card');
+  mc.hidden = !cur;
+  if(cur) mc.querySelector('small').textContent = cur.name + ': its 10 sheets';
+  document.querySelectorAll('#menu [data-nav]').forEach(b => b.classList.toggle('cur',
+    (b.dataset.nav==='home' && atHome) || (b.dataset.nav==='card' && view==='cards' && cur) || b.dataset.nav===view));
+}
+function goBack(){
+  if(history.state && history.state.depth > 0) history.back();
+  else if(view==='cards' && cur) go('cards', null, {replace:true});
+  else go('cards', cur ? cur.name : null, {replace:true});
+}
+function openMenu(){ document.getElementById('menu').hidden = false; document.getElementById('menubtn').setAttribute('aria-expanded','true'); }
+function closeMenu(){ document.getElementById('menu').hidden = true; document.getElementById('menubtn').setAttribute('aria-expanded','false'); }
+document.getElementById('menubtn').onclick = e => { e.stopPropagation(); document.getElementById('menu').hidden ? openMenu() : closeMenu(); };
+document.getElementById('menu').onclick = e => { const b = e.target.closest('[data-nav]'); if(!b) return;
+  const n = b.dataset.nav;
+  if(n==='home') go('cards', null); else if(n==='card') go('cards'); else go(n); };
+document.addEventListener('click', e => { if(!e.target.closest('.menuwrap')) closeMenu(); });
+document.addEventListener('keydown', e => { if(e.key==='Escape') closeMenu(); });
+document.getElementById('backbtn').onclick = goBack;
+document.getElementById('homebtn').onclick = () => go('cards', null);
+window.addEventListener('popstate', () => applyRoute(true));
 document.getElementById('steps').onclick = e => { const b = e.target.closest('.step'); if(!b) return;
-  if(b.dataset.tab==='cards'){ showTab('cards'); return; }
-  if(b.dataset.go==='draw' && deck.size >= 10){ showTab('draw'); drawHand(); return; }
-  showTab('draw'); };
-document.querySelector('nav.more').onclick = e => { const b = e.target.closest('button'); if(b) showTab(b.dataset.tab); };
+  if(b.dataset.tab==='cards'){ go('cards'); return; }
+  go('draw');
+  if(b.dataset.go==='draw' && deck.size >= 10) drawHand(); };
+document.querySelector('nav.more').onclick = e => { const b = e.target.closest('button'); if(b) go(b.dataset.tab); };
 
 // ---------- step 1: card picker ----------
 let cur = null, act = -1;
-function selectCard(name, scroll=true){
-  cur = DATA.cards.find(c => c.name === name) || null;
-  document.getElementById('q').value = cur ? cur.name : '';
-  closeOpts();
-  history.replaceState(null, '', cur ? '#' + encodeURIComponent(cur.name) : location.pathname);
-  renderCards();
-  if(cur && scroll) document.querySelector('#detail .hero')?.scrollIntoView({behavior:'smooth', block:'start'});
-}
+function selectCard(name){ go('cards', name || null); }
 function matches(){
   const q = plain(document.getElementById('q').value);
   return DATA.cards.filter(c => !q || plain(c.name).includes(q)).sort((a,b) =>
@@ -301,7 +384,7 @@ function renderCards(){
       ${usesTickets ? `<div class="tickets"><b>Spare tickets</b><div class="seg" id="bank"></div>
         <span class="help">How many tickets you'll usually have saved from other cards when this card places a sticker. More tickets unlock pricier stickers. Not sure? Leave it at 2.</span></div>` : ''}
       ${c.unit && b.ev!=null ? `<p class="note">Average across all possible draws: <b>${c.unit.startsWith('chance') ? Math.round(b.ev*100)+'%' : b.ev}</b> ${esc(c.unit)}.</p>` : ''}
-      <button class="linkbtn" onclick="selectCard(null)">← Choose a different card</button></div></div>
+      <button class="linkbtn" onclick="go('cards', null)">← Choose a different card</button></div></div>
     <h2 class="sec">Bring these 10 sheets</h2>
     <p class="sub">Ranked from most to least important for ${esc(c.name)}. Under each sheet is the sticker to place if you draw it. Tap a sheet to see all its stickers.</p>
     <div class="tiles">${b.picks.map((p,i) => `<div class="tile ${p.flex?'spare':''}" data-sheet="${p.id}">
@@ -315,7 +398,7 @@ function renderCards(){
     <div class="cta"><p><b>Next:</b> bring these 10 and see what a random draw gives you.</p>
       <button class="btn primary" id="go-draw">Use these 10 and draw 3 →</button></div>`;
   if(usesTickets) seg(document.getElementById('bank'), {0:'0',2:'2',4:'4',6:'6'}, 'bank', renderCards);
-  document.getElementById('go-draw').onclick = () => { deck = new Set(b.picks.map(p=>p.id)); saveDeck(); showTab('draw'); drawHand(); };
+  document.getElementById('go-draw').onclick = () => { deck = new Set(b.picks.map(p=>p.id)); saveDeck(); go('draw'); drawHand(); };
 }
 
 // ---------- steps 2 & 3: build and draw ----------
@@ -374,9 +457,17 @@ function renderDraw(){
       <p class="hint">These 3 sheets are your only stickers this game. Tap a sticker to mark it as placed. Each sheet also has 3 art stickers (not shown).</p>`;
   }
   const recIds = cur ? new Set(cur.banks[st.bank].picks.map(p=>p.id)) : new Set();
-  document.getElementById('pickgrid').innerHTML = DATA.sheets.map(s => {
-    const on = deck.has(s.id), best = s.abilities.slice().sort((a,b)=>b.score-a.score)[0];
-    return `<button class="pk ${on?'on':''}" data-pick="${s.id}"><span class="box">${on?'✓':''}</span><span><b>${esc(s.name)}</b>${recIds.has(s.id)?'<span class="rec">★</span>':''}<div class="t">#${s.id} · ${best.cost} TK ${esc(best.text.length>60?best.text.slice(0,58)+'…':best.text)}</div></span></button>`;
+  const pq = (document.getElementById('psearch').value || '').toLowerCase().trim();
+  const hay = s => [s.name, '#'+s.id, ...s.names, ...s.abilities.map(a=>a.text), ...s.pts.map(p=>p.p+'/'+p.t)].join(' ').toLowerCase();
+  const shown = DATA.sheets.filter(s => (!pq || pq.split(/\s+/).every(w => hay(s).includes(w)))
+    && (st.pf==='all' || (st.pf==='chosen' && deck.has(s.id)) || (st.pf==='rec' && recIds.has(s.id))));
+  if(!shown.length){ document.getElementById('pickgrid').innerHTML = '<p class="hint">No sheets match. Try another word, or set the filter to All.</p>'; return; }
+  document.getElementById('pickgrid').innerHTML = shown.map(s => {
+    const on = deck.has(s.id);
+    const lines = s.abilities.map(a => `${a.cost} TK ${a.text}`).concat(s.pts.map(p => `${p.cost} TK ${p.p}/${p.t}`));
+    const hit = pq ? lines.find(l => pq.split(/\s+/).some(w => l.toLowerCase().includes(w))) : null;
+    const line = hit || lines[0];
+    return `<button class="pk ${on?'on':''}" data-pick="${s.id}"><span class="box">${on?'✓':''}</span><span><b>${esc(s.name)}</b>${recIds.has(s.id)?'<span class="rec">★</span>':''}<div class="t">#${s.id} · ${esc(line.length>70?line.slice(0,68)+'…':line)}</div></span></button>`;
   }).join('');
 }
 document.getElementById('tab-draw').addEventListener('click', e => {
@@ -385,8 +476,10 @@ document.getElementById('tab-draw').addEventListener('click', e => {
   const k = e.target.closest('[data-stk]');
   if(k){ const key = k.dataset.stk; used.has(key) ? used.delete(key) : used.add(key); k.classList.toggle('used'); }
 });
-document.getElementById('playsel').onchange = e => { selectCard(e.target.value || null, false); renderDraw(); };
+document.getElementById('playsel').onchange = e => { go('draw', e.target.value || null, {replace:true}); };
 document.getElementById('drawbtn').onclick = drawHand;
+document.getElementById('psearch').oninput = () => renderDraw();
+seg(document.getElementById('pfilter'), {all:'All', chosen:'Chosen', rec:'★ Recommended'}, 'pf', renderDraw);
 document.getElementById('dclear').onclick = () => { deck.clear(); hand = []; saveDeck(); renderDraw(); };
 document.getElementById('loadbest').onclick = () => { if(!cur) return; deck = new Set(cur.banks[st.bank].picks.map(p => p.id)); hand = []; saveDeck(); renderDraw(); };
 
@@ -433,13 +526,12 @@ qEl.onkeydown = e => {
 document.getElementById('opts').onmousedown = e => { const li = e.target.closest('li[data-name]'); if(li){ e.preventDefault(); selectCard(li.dataset.name); } };
 qEl.onblur = () => setTimeout(closeOpts, 100);
 document.getElementById('browse').onclick = e => { const b = e.target.closest('[data-card]'); if(b) selectCard(b.dataset.card); };
-window.addEventListener('hashchange', () => { const n = decodeURIComponent(location.hash.slice(1)); if(n !== (cur&&cur.name)) selectCard(n); });
 document.getElementById('q2').oninput = e => { st.q2 = e.target.value; renderSheets(); };
 seg(document.getElementById('sort'), {popular:'Most recommended', best:'Best ability', id:'Sheet #'}, 'sort', renderSheets);
 document.getElementById('method').innerHTML = __METHOD__;
-cur = DATA.cards.find(c => c.name === decodeURIComponent(location.hash.slice(1))) || null;
-if(cur) qEl.value = cur.name;
-renderCards(); renderSheets(); renderDraw();
+renderSheets();
+if(!history.state) history.replaceState({depth:0}, '', location.href);
+applyRoute(false);
 </script>
 </body>
 </html>

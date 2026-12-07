@@ -20,7 +20,8 @@ def rocketship(hand):
     best = 0
     for L in set(n[0].upper() for n in names):
         best = max(best, min(2, sum(1 for n in names if n[0].upper() == L)))
-    return best
+    # tie-break toward the guide's plan: ten sheets with a C sticker guarantee two C's
+    return best + (0.01 if sum(1 for n in names if n[0].upper() == 'C') >= 2 else 0)
 
 def animate_object(bank):
     budget = 7 + bank
@@ -56,7 +57,7 @@ def card(name, cid, legal, role, how, grant=0, guide='', **prof):
 card('Aerialephant', 'W', True, 'placer', 'ETB: 1 ticket, then any sticker on a nonland permanent you own', 1, kinds=ALL)
 card('Ambassador Blorpityblorpboop', 'GU', True, 'placer', 'ETB: 3 tickets + any sticker. Its base P/T becomes the total P/T of all your stickers, so big P/T stickers count double.', 3,
      kinds=ALL, pt_fn=lambda p, t: (p + t) * 0.55)
-card('Animate Object', 'U', False, 'placer', '7 tickets; token gets a P/T sticker plus name/art/ability stickers. Tickets are shared between the P/T and ability sticker.', 7, kinds=ALL, special='animate')
+card('Animate Object', 'U', False, 'placer', '7 tickets; your object becomes a creature token with the P/T sticker you place, plus an ability sticker if you have tickets left. The listed pick is the P/T sticker.', 7, kinds=ALL, special='animate')
 card('Bioluminary', 'U', True, 'placer', 'Repeatable: 2 tickets + any sticker on each combat-damage hit', 2, kinds=ALL, k=2)
 card('Carnival Carnivore', 'B', True, 'placer', 'ETB: 1 ticket + any sticker', 1, kinds=ALL)
 card('Chicken Troupe', 'G', True, 'placer', 'ETB: 1 ticket + any sticker', 1, kinds=ALL)
@@ -137,7 +138,8 @@ def build_profile(c, bank):
     elif sp == 'rocket':
         prof['pair_fn'] = rocketship
     elif sp == 'pin':
-        prof['free_limit'] = 2 + bank  # X=2 on curve (3 mana), more X with more mana
+        prof['free_limit'] = min(6, 2 + bank)  # X=2 on curve (3 mana), more X with more mana
+        budget = prof['free_limit']
     if c['role'] in ('art', 'payoff'):
         prof = dict(GENERAL)
         budget = min(6, 2 + bank)
@@ -299,11 +301,20 @@ for c in C:
                 lab = best_pick(GENERAL, fb, SHEETS[[s['id'] for s in SHEETS].index(i)])
                 picks.append({'id': i, 'pick': lab, 'flex': True})
                 continue
-            lab = best_pick(prof, budget, byid[i]) if not prof.get('pair_fn') else ('n', 0, ' / '.join(byid[i]['names']))
+            if sp == 'animate':
+                ap = dict(kinds={'pt'}, pt_fn=lambda p, t: p * 0.8 + t * 0.4)
+                lab = best_pick(ap, budget, byid[i])
+            elif sp == 'rocket':
+                cn = [n for n in byid[i]['names'] if n[0].upper() == 'C']
+                lab = ('n', 0, cn[0] if cn else byid[i]['names'][0])
+            else:
+                lab = best_pick(prof, budget, byid[i])
             picks.append({'id': i, 'pick': lab})
         picks.sort(key=lambda p: bool(p.get('flex')))  # flex slots last (stable)
         allmap = None
-        if not prof.get('pair_fn'):
+        if sp == 'animate':
+            allmap = {s['id']: best_ref(dict(kinds={'pt'}, pt_fn=lambda p, t: p * 0.8 + t * 0.4), budget, s) for s in sheets}
+        elif not prof.get('pair_fn'):
             allmap = {s['id']: best_ref(prof, budget, s) for s in sheets}
         entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks, 'all': allmap}
     results.append(entry)
