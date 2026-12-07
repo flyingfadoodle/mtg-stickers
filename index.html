@@ -159,7 +159,7 @@ function renderCards(){
       <div><h2><a href="${sfl(c.name)}" target="_blank" rel="noopener">${esc(c.name)}</a></h2>
       <div class="meta">${tags}</div>
       <p class="how">${esc(c.how)}</p>
-      <ol class="sheets">${b.picks.map((p,i) => `<li data-sheet="${p.id}"><span class="rank">${i+1}</span><div><div class="sname">${esc(S[p.id].name)}</div><div class="take">${p.flex?'<span class="k f">FLEX</span>':''}${pickHTML(p.pick)}</div></div></li>`).join('')}</ol>
+      <ol class="sheets">${b.picks.map((p,i) => `<li data-sheet="${p.id}" class="${p.flex?'flex':''}" title="${p.flex?'Flex slot: never decides a draw for this card':''}"><span class="rank">${i+1}</span><div><div class="sname">${esc(S[p.id].name)}</div><div class="take">${p.flex?'<span class="k f">FLEX</span>':''}${pickHTML(p.pick)}</div></div></li>`).join('')}</ol>
       ${b.picks.some(p=>p.flex)?`<div class="ev">Dashed sheets are flex slots. They never decide a draw for this card, so they hold the strongest general sheets for your other sticker cards.</div>`:''}<div class="ev">Average value of a random three-sheet draw: <b>${b.ev}</b>${c.role==='name'?' (in that card\'s own units, e.g. unique vowels)':''}</div></div></div>`;
   }).join('');
 }
