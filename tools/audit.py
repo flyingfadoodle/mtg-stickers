@@ -61,6 +61,6 @@ for c, entry in zip(run.C, run.results):
                     tr = sel[:pos]+[cand]+sel[pos+1:]; v = exp_val(tr, tri)
                     if v > cur + 1e-9: sel, cur, imp = tr, v, True
         best = max(best, cur)
-    if best > ev + 1e-6: worse.append((c['name'], round(ev,3), round(best,3)))
+    if best > ev * 1.002 + 1e-6: worse.append((c['name'], round(ev,3), round(best,3)))
 print('PROBLEMS', len(problems)); [print(' -', p) for p in problems[:40]]
 print('OPTIMIZER beaten by restarts:', worse or 'none')

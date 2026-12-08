@@ -192,18 +192,32 @@ def optimize_fast(prof, budget, sheets):
     solo = [(opts[i][0] if opts[i] else 0) if opts[i] is not None else 0 for i in range(48)]
     start = sorted(range(48), key=lambda i: (solo[i], tb[i]), reverse=True)[:10]
     score = lambda sel: exp(sel) + sum(tb[i] for i in sel)
-    sel, best = start, score(start)
-    improved = True
-    while improved:
-        improved = False
-        for pos in range(10):
-            for cand in range(48):
-                if cand in sel:
-                    continue
-                trial = sel[:pos] + [cand] + sel[pos + 1:]
-                sc = score(trial)
-                if sc > best + 1e-9:
-                    sel, best, improved = trial, sc, True
+    def climb(sel):
+        best = score(sel)
+        improved = True
+        while improved:
+            improved = False
+            for pos in range(10):
+                for cand in range(48):
+                    if cand in sel:
+                        continue
+                    trial = sel[:pos] + [cand] + sel[pos + 1:]
+                    sc = score(trial)
+                    if sc > best + 1e-9:
+                        sel, best, improved = trial, sc, True
+        return sel, best
+    sel, best = climb(start)
+    if prof.get('pair_fn'):  # bumpier objective: add random restarts
+        import random
+        rng = random.Random(7)
+        seeds = [rng.sample(range(48), 10) for _ in range(12)]
+        for L in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':  # letter-themed seeds (Rocketship)
+            withL = sorted([i for i in range(48) if any(n[0].upper() == L for n in sheets[i]['names'])], key=lambda i: -tb[i])
+            if len(withL) >= 10: seeds.append(withL[:10])
+        for sd in seeds:
+            s2, b2 = climb(sd)
+            if b2 > best + 1e-9:
+                sel, best = s2, b2
     # order by how much each sheet contributes (drop-one loss), then general strength
     e = exp(sel)
     def contrib(i):
@@ -323,7 +337,13 @@ for c in C:
             allmap = {s['id']: best_ref(dict(kinds={'pt'}, pt_fn=lambda p, t: p * 0.8 + t * 0.4), budget, s) for s in sheets}
         elif not prof.get('pair_fn'):
             allmap = {s['id']: best_ref(prof, budget, s) for s in sheets}
-        entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks, 'all': allmap}
+        # For the deck builder: each sheet's top-k option values for this card (k>1 only; k=1 uses 'all')
+        kk = prof.get('k', 1)
+        tops = None
+        if kk > 1 and not prof.get('pair_fn'):
+            tops = {s['id']: [round(v, 3) for v in sorted(options(s, prof, budget), reverse=True)[:kk]] for s in sheets}
+        entry['banks'][bank] = {'budget': budget, 'ev': round(e, 2), 'picks': picks, 'all': allmap, 'k': kk, 'tops': tops,
+                                'special': sp if sp in ('animate', 'rocket') else None}
     results.append(entry)
     print(c['name'], [p['id'] for p in entry['banks'][2]['picks']], entry['banks'][2]['ev'], flush=True)
 

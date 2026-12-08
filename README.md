@@ -6,7 +6,8 @@ In constructed formats you bring at least ten different sticker sheets, and thre
 
 1. **Pick your sticker card.** You get the 10 best sheets for it, ranked, with the sticker to place from each.
 2. **Bring 10 sheets.** Use the recommended 10, or choose your own.
-3. **Draw 3.** A simulated game picks 3 at random, and the best sticker for your card is starred.
+3. **Several sticker cards?** The deck builder finds one set of 10 for all of them and shows how close each card gets to its own ideal.
+4. **Draw 3.** A simulated game picks 3 at random, and the best sticker for your card is starred.
 
 **Live site:** https://flyingfadoodle.github.io/mtg-stickers/
 
